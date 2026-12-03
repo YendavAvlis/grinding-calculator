@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Injustice • Online Battle Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#111216">
+  <script src="script.js" defer></script>
+  <script src="tracker.js" defer></script>
+</head>
+<body>
+  <main class="app-shell dashboard">
+    <header class="dash-header"><div><div class="eyebrow">INJUSTICE / ONLINE BATTLE</div><h1>Grinding dashboard <span class="version">V10</span></h1><p>Plan your grind. Track results. Build a stronger roster.</p></div><div class="actions"><button type="button" class="action" id="backup-export">Export backup</button><button type="button" class="action" id="backup-restore">Restore backup</button><input id="backup-file" type="file" accept=".json,application/json" hidden></div></header>
+    <nav class="dash-nav" aria-label="Dashboard sections">
+      <button type="button" data-view="home">Overview</button><button type="button" data-view="planner" aria-current="page">Calculator</button><button type="button" data-view="teams">Teams <span id="nav-team-count">0</span></button><button type="button" data-view="battles">Battle log</button><button type="button" data-view="rankings">Rankings</button><button type="button" data-view="seasons">Seasons</button><button type="button" data-view="analytics">Analytics</button><button type="button" data-view="session">Session planner</button><button type="button" data-view="insights">Season insights</button><button type="button" data-view="inventory">Inventory</button><button type="button" data-view="advisor">Upgrade advisor</button><button type="button" data-view="opponents">Opponents</button><button type="button" data-view="activity">Activity</button>
+    </nav>
+    <p class="helper" id="tracker-status" role="status">Dashboard data is stored locally on this browser.</p>
+    <div id="view-home" class="dash-view" hidden>
+      <section class="panel"><div class="section-head"><div><div class="eyebrow">COMMAND CENTER / V10</div><h2>Season overview</h2><p>Your daily goals, latest results and quick actions.</p></div><button type="button" class="action" id="pwa-install" hidden>Install dashboard</button></div>
+      <details class="dashboard-preferences"><summary>Personalise dashboard</summary><div class="actions" id="home-preferences"></div><label class="check-label"><input id="home-default" type="checkbox"> Open Overview at startup</label></details><p class="helper" id="pwa-status">Installable from localhost or HTTPS; standalone HTML remains usable offline.</p></section>
+      <section class="panel season-panel" data-home-panel="goals"><div class="section-head"><div><h2>Season goals</h2><p>Compare your recorded daily BR with a fixed pace plan.</p></div></div><div id="goal-kpis" class="tracker-kpis"></div><div id="goal-chart"></div><div class="table-wrap"><table class="tracker-table"><thead><tr><th>Date</th><th>Planned BR</th><th>Logged BR</th><th>Difference</th></tr></thead><tbody id="goal-table"></tbody></table></div><p class="helper">Daily earned BR is taken from battle logs, not inferred from leaderboard totals. Fixed plan divides the season target across start-to-end dates (end date exclusive); today's figure is a full-day goal. Missing logs are not evidence of zero actual play.</p></section>
+      <section class="panel season-panel" data-home-panel="quick"><div class="section-head"><div><h2>Quick battle log</h2><p>Record a ladder without leaving Overview. Duration is entered manually.</p></div></div><form id="quick-form" class="tracker-form"><div class="entry-grid"><label>Team<select id="quick-team" required></select></label><label>Mode<select id="quick-mode"><option value="standard">Standard</option><option value="epic" selected>Epic</option><option value="ultimate">Ultimate</option></select></label><label>Fights won<select id="quick-wins"></select></label><label>Actual BR<input id="quick-br" type="number" min="0" max="1000000000" step="1" required></label><label>Minutes (optional)<input id="quick-time" type="number" min="0.1" max="1440" step="0.1"></label><label>Opponent / notes (optional)<input id="quick-notes" maxlength="2000"></label></div><label class="check-label"><input id="quick-add" type="checkbox"> Add earned BR to current season total (only if not already counted)</label><div class="actions"><button class="action primary" type="submit" id="quick-submit">Record ladder</button><button class="action" id="quick-details" type="button">Open detailed log</button></div><p class="helper" id="quick-status" role="status"></p></form></section>
+      <section class="panel season-panel" data-home-panel="compare"><h2>Compare two teams</h2><div class="entry-grid filters"><label>Team A<select id="compare-a"></select></label><label>Team B<select id="compare-b"></select></label><label>Season<select id="compare-season"></select></label><label>Mode<select id="compare-mode"><option value="all">All modes</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label></div><label class="check-label"><input id="compare-current" type="checkbox" checked> Current builds only</label><div id="team-compare"></div><p class="helper">Weighted BR/min uses timed attempts only. Compare like modes and adequate samples; mixed modes and opponents can affect results.</p></section>
+      <section class="panel season-panel" data-home-panel="recent"><h2>Recent activity</h2><div id="home-activity"></div><button class="action" type="button" id="all-activity">View activity history</button></section>
+    </div>
+    <div id="view-activity" class="dash-view" hidden><section class="panel"><div class="section-head"><div><div class="eyebrow">ROSTER / CHANGE HISTORY</div><h2>Activity history</h2><p>Changes recorded from V10 onward. Historical battle snapshots remain unchanged.</p></div><button id="activity-export" type="button" class="action">Export CSV</button></div><label class="analysis-team-filter">Filter<select id="activity-filter"><option value="all">All changes</option><option value="team">Team changes</option><option value="inventory">Inventory changes</option></select></label><div id="activity-list"></div></section></div>
+    <div id="view-planner" class="dash-view">
+    <section class="panel" aria-label="Battle Rating grinding calculator">
+      <div class="panel-header">
+        <h1>Battle Rating grinding calculator</h1>
+        <p>Plan your roster rotations and season target for Standard, Epic or Ultimate battles.</p>
+      </div>
+
+      <div class="control-group">
+        <div class="control-heading">
+          <label for="teams-range">Available teams</label>
+          <output id="teams-value" for="teams-range">10</output>
+        </div>
+        <input type="range" id="teams-range" min="1" max="20" step="1" value="10">
+        <div class="range-scale" aria-hidden="true">
+          <span>1</span>
+          <span>20</span>
+        </div>
+      </div>
+
+      <fieldset class="control-group mode-group">
+        <legend>Battle mode</legend>
+        <div class="mode-options" role="radiogroup" aria-label="Battle mode">
+          <label class="mode-card">
+            <input type="radio" name="mode" value="standard">
+            <span class="custom-radio" aria-hidden="true"></span>
+            <span class="mode-copy">Standard — 3 battles</span>
+          </label>
+          <label class="mode-card">
+            <input type="radio" name="mode" value="epic" checked>
+            <span class="custom-radio" aria-hidden="true"></span>
+            <span class="mode-copy">Epic — 5 battles</span>
+          </label>
+          <label class="mode-card">
+            <input type="radio" name="mode" value="ultimate">
+            <span class="custom-radio" aria-hidden="true"></span>
+            <span class="mode-copy">Ultimate — 7 battles</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset class="control-group">
+        <legend>Assumed average BR per fight</legend>
+        <div class="chip-options" role="radiogroup" aria-label="Assumed average BR per fight">
+          <label class="chip">
+            <input type="radio" name="avg-br" value="3000">
+            <span>3,000</span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="avg-br" value="4000" checked>
+            <span>4,000</span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="avg-br" value="4500">
+            <span>4,500</span>
+          </label>
+          <label class="chip">
+            <input type="radio" name="avg-br" value="5000">
+            <span>5,000</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="control-group custom-br">
+        <div class="control-heading"><label for="average-input">Custom average BR per fight</label><input type="number" id="average-input" min="1" max="5000" step="1" value="4000" inputmode="numeric" aria-describedby="average-help"></div>
+        <input type="range" id="average-range" min="1" max="5000" step="1" value="4000" aria-label="Average BR per fight slider">
+        <div class="range-scale" aria-hidden="true"><span>1</span><span>5,000</span></div>
+        <p class="helper" id="average-help">Type any whole number from 1 to 5,000 BR, or use the slider or presets.</p>
+      </div>
+
+      <div class="control-group">
+        <div class="control-heading">
+          <label for="completion-range"><span id="completion-mode">Epic</span> completion rate</label>
+          <output id="completion-value" for="completion-range">100%</output>
+        </div>
+        <input type="range" id="completion-range" min="0" max="100" step="5" value="100">
+        <div class="range-scale" aria-hidden="true">
+          <span>0%</span>
+          <span>100%</span>
+        </div>
+        <p class="helper">Each battle mode remembers its own completion rate while you switch between them.</p>
+      </div>
+
+      <section class="results" aria-live="polite" aria-atomic="true">
+        <div class="result-block highlight">
+          <p class="result-label">BR from completed ladders per full roster rotation</p>
+          <strong id="rotation-br" class="hero-value">300,000 BR</strong>
+        </div>
+
+        <div class="summary-grid">
+          <article class="result-card">
+            <p class="result-label">100% completion</p>
+            <strong id="perfect-br">300,000</strong>
+          </article>
+          <article class="result-card">
+            <p class="result-label">Three full rotations</p>
+            <strong id="three-rotations">900,000</strong>
+          </article>
+          <article class="result-card subtle">
+            <p class="result-label">BR per completed ladder</p>
+            <strong id="ladder-br">30,000</strong>
+          </article>
+          <article class="result-card subtle">
+            <p class="result-label">Expected BR per attempt</p>
+            <strong id="expected-ladder-br">30,000</strong>
+          </article>
+        </div>
+      </section>
+
+      <p class="note">Conservative estimate with fixed completion bonuses and sufficient energy. Excludes BR earned from incomplete ladders, defensive wins and bonus missions.</p>
+    </section>
+    <section class="panel season-panel" aria-label="Season target calculator">
+      <div class="panel-header"><h2>Season target calculator</h2><p>Calculate how many ladders you need to reach your target using your selected battle mode.</p></div>
+      <fieldset class="control-group">
+        <legend>Season BR target</legend>
+        <div class="chip-options" role="radiogroup" aria-label="Season BR target">
+          <label class="chip"><input type="radio" name="target" value="2500000"><span>2.5M</span></label>
+          <label class="chip"><input type="radio" name="target" value="3000000" checked><span>3M</span></label>
+          <label class="chip"><input type="radio" name="target" value="3500000"><span>3.5M</span></label>
+        </div>
+      </fieldset>
+      <div class="field-grid control-group">
+        <label for="custom-target">Custom target (BR)<input type="number" id="custom-target" min="1" max="1000000000" step="1" value="3000000" inputmode="numeric"></label>
+        <label for="current-br">Current BR<input type="number" id="current-br" min="0" max="1000000000" step="1" value="0" inputmode="numeric"></label>
+        <label for="remaining-days">Days remaining<input type="number" id="remaining-days" min="1" max="7" step="1" value="7" inputmode="numeric"></label>
+      </div>
+      <p class="helper storage-status" id="storage-status" role="status">Progress is saved automatically on this browser.</p>
+      <div class="season-progress"><div class="control-heading"><span>Season progress</span><output id="progress-value">0%</output></div><progress id="season-progress" max="100" value="0" aria-label="Season progress"></progress><p class="helper" id="season-progress-label">3,000,000 BR remaining</p></div>
+      <section class="results" aria-live="polite" aria-atomic="true">
+        <div class="result-block"><p class="result-label"><span id="selected-mode">Epic</span> ladder attempts needed</p><strong class="hero-value" id="attempts">100</strong></div>
+        <div class="summary-grid">
+          <article class="result-card"><p class="result-label">Attempts per day</p><strong id="attempts-day">15</strong></article>
+          <article class="result-card"><p class="result-label">Daily BR target</p><strong id="daily-br">428,572</strong></article>
+          <article class="result-card subtle"><p class="result-label">Completed ladders needed</p><strong id="completed-needed">100</strong></article>
+          <article class="result-card subtle"><p class="result-label">Full roster rotations needed</p><strong id="rotations-needed">10</strong></article>
+        </div>
+        <p id="planner-note" class="note">Estimates are rounded up to whole attempts and rotations.</p>
+      </section>
+    </section>
+    <section class="panel comparison-panel" aria-label="Compare battle modes">
+      <div class="panel-header"><h2>Compare all ladders</h2><p>All three modes use your current average BR and roster size, with separate completion rates.</p></div>
+      <div class="comparison-grid" id="comparison-grid"></div>
+      <p class="note">Select a mode to adjust its completion rate above. Fewer estimated attempts does not necessarily mean less playing time.</p>
+    </section>
+    </div>
+    <div id="view-teams" class="dash-view" hidden>
+      <section class="panel"><div class="section-head"><div><h2>Team roster</h2><p>Manage three-character teams, promotions and gear builds.</p></div><button class="action" id="import-roster" type="button">Import my 20-team plan</button></div>
+      <p class="helper">Imported builds are editable proposals from your recorded roster. Importing does not create invented battle results or overwrite existing teams.</p>
+      <form id="team-form" class="tracker-form"><h3 id="team-form-heading">Add a team</h3>
+      <div class="entry-grid"><label>Team name<input id="team-name" required maxlength="100" placeholder="e.g. Lord Joker"></label><label>Status<select id="team-status"><option>Active</option><option>Retest</option><option>Development</option><option>Reserve</option></select></label></div>
+      <div id="member-fields" class="member-fields"></div><datalist id="owned-character-list"></datalist><p class="helper">Choose a confirmed owned character or type a name. Add gear from the inventory selector or enter comma-separated gear names.</p>
+      <label>Notes / previous observations<textarea id="team-notes" rows="2" maxlength="3000" placeholder="Difficult opponents, gear changes or testing notes"></textarea></label>
+      <div class="actions"><button class="action primary" type="submit" id="team-submit">Save team</button><button class="action" type="button" id="team-cancel" hidden>Cancel edit</button></div></form>
+      <div class="section-head roster-toolbar"><h3>Saved teams <span id="roster-count" class="version">0</span></h3><button class="action" id="use-roster-count" type="button">Use active count in calculator</button></div><div id="team-list" class="team-grid"></div></section>
+    </div>
+    <div id="view-battles" class="dash-view" hidden>
+      <section class="panel"><div class="section-head"><div><h2>Battle log</h2><p>Record each ladder, including unsuccessful attempts.</p></div></div>
+      <form id="battle-form" class="tracker-form"><div class="entry-grid"><label>Team<select id="battle-team" required></select></label><label>Battle mode<select id="battle-mode"><option value="standard">Standard · 3</option><option value="epic" selected>Epic · 5</option><option value="ultimate">Ultimate · 7</option></select></label><label>Date<input id="battle-date" type="date" required></label><label>Season<select id="battle-season" required></select></label><label>Fights won<input id="battle-wins" type="number" min="0" max="5" step="1" value="5" required></label><label>Total BR earned<input id="battle-br" type="number" min="0" max="1000000000" step="1" required placeholder="Actual BR, including any bonus"></label><label>Time (minutes, optional)<input id="battle-time" type="number" min="0.1" max="1440" step="0.1" placeholder="e.g. 8.5"></label><label>Opening BR (optional)<input id="battle-opening" type="number" min="0" max="5000" step="1" placeholder="e.g. 4000"></label></div><p class="helper" id="battle-outcome">Completed ladder: 5/5.</p><div class="entry-grid"><label>Key opponent faction<select id="battle-faction"><option value="">Not recorded</option><option>Blackest Night</option><option>Flashpoint</option><option>Red Son</option><option>Arkham</option><option>Batman Ninja</option><option>Metal</option><option>Suicide Squad</option><option>Justice League</option><option>Other / mixed</option></select></label><label>Opponent lineup (optional)<input id="battle-lineup" maxlength="250" placeholder="e.g. FP Batman, Aquaman, Deathstroke"></label><label>Opponent gear (optional)<input id="battle-enemy-gear" maxlength="250" placeholder="e.g. Tantu Totem, Astro-Harness"></label></div><p class="helper">For a failed ladder record the opponent that ended it. For a completed ladder record one notable opponent encountered, if any.</p><label>Opponents / reason for loss / gear notes<textarea id="battle-notes" rows="2" maxlength="2000" placeholder="e.g. Flashpoint, lost at fight 6"></textarea></label><label class="check-label"><input id="battle-add-br" type="checkbox"> Add this earned BR to the current calculator total</label><p class="helper">Only check this if the BR has not already been included in your current total. Archived-season logs cannot update current BR.</p><div class="actions"><button type="submit" class="action primary" id="battle-submit">Record ladder</button><button type="button" class="action" id="battle-cancel" hidden>Cancel edit</button></div></form>
+      <div class="section-head roster-toolbar"><h3>Recorded ladders</h3><button class="action" id="export-csv" type="button">Export CSV</button></div><div class="entry-grid filters"><label>Season<select id="log-season-filter"></select></label><label>Mode<select id="log-mode-filter"><option value="all">All modes</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label></div><div id="battle-list"></div></section>
+    </div>
+    <div id="view-rankings" class="dash-view" hidden><section class="panel"><div class="section-head"><div><h2>Team efficiency</h2><p>Compare actual results instead of theoretical rewards.</p></div></div><div class="entry-grid filters"><label>Season<select id="ranking-season"></select></label><label>Battle mode<select id="ranking-mode"><option value="all">All modes</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label></div><div class="tracker-kpis" id="ranking-kpis"></div><h3>Efficiency leaderboard</h3><div class="table-wrap"><table class="tracker-table"><thead><tr><th>Team</th><th>Attempts</th><th>Complete</th><th>Win rate*</th><th>Avg BR</th><th>BR/min</th></tr></thead><tbody id="ranking-body"></tbody></table></div><p class="helper">Ranked by total BR ÷ total minutes for timed ladders only. Untimed ladders still count towards completion and average BR. *Fight win rate assumes a failed ladder ends at the first loss. Small samples can be misleading. Compare like modes and builds.</p><div id="ranking-insight" class="note"></div></section></div>
+    <div id="view-seasons" class="dash-view" hidden><section class="panel"><div class="section-head"><div><h2>Season history</h2><p>Save leaderboard checkpoints and archive completed seasons.</p></div></div><form id="season-form" class="tracker-form"><h3>Current season</h3><div class="entry-grid"><label>Reward / season name<input id="season-name" required maxlength="100"></label><label>Start date<input id="season-start" type="date"></label><label>End date<input id="season-end" type="date"></label><label>Highest Top 2% BR / cutoff<input id="season-cutoff" type="number" min="0" max="1000000000" step="1" placeholder="Optional"></label><label>Observed ranking<select id="season-rank"><option value="">Not recorded</option><option>Top 1%</option><option>Top 2%</option><option>Top 3%</option><option>Top 4%</option><option>Top 5%</option><option>Other</option></select></label></div><p class="helper" id="season-current-summary"></p><div class="actions"><button class="action primary" type="submit">Save checkpoint</button><button class="action" type="button" id="archive-season">Archive & start new season</button></div><p class="helper">Checkpoints use the current BR and target from your calculator. Archiving captures final values and resets only current BR after confirmation.</p></form><h3>Current checkpoints</h3><div id="checkpoint-list"></div><h3>Archived seasons</h3><div id="season-list"></div></section></div>
+    <div id="view-analytics" class="dash-view" hidden>
+      <section class="panel"><div class="section-head"><div><div class="eyebrow">PERFORMANCE / ANALYTICS</div><h2>Performance analytics</h2><p>Real results, including incomplete ladders. Filter by season and mode.</p></div></div>
+      <div class="entry-grid filters"><label>Season<select id="analysis-season"></select></label><label>Mode<select id="analysis-mode"><option value="all">All modes</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label></div>
+      <label class="analysis-team-filter">Team<select id="analysis-team"></select></label><div class="tracker-kpis" id="analysis-kpis"></div><div class="analytics-grid"><article class="analysis-card"><h3>Team efficiency</h3><p class="helper">Weighted BR/min · timed runs only</p><div id="eff-chart"></div></article><article class="analysis-card"><h3>Completion by team</h3><p class="helper">All recorded attempts</p><div id="complete-chart"></div></article></div>
+      <article class="analysis-card trend-card"><h3>Mode efficiency</h3><p class="helper">Weighted BR/min by battle mode · timed runs only</p><div id="mode-chart"></div></article><article class="analysis-card trend-card"><h3>Daily performance</h3><p class="helper">Daily completion rate and total recorded BR. Days without logs are omitted.</p><div id="daily-chart"></div></article></section>
+      <section class="panel season-panel"><div class="section-head"><div><h2>Gear and build comparison</h2><p>Compare exact character, elite and gear snapshots recorded with each ladder.</p></div></div><div class="entry-grid filters"><label>Team<select id="build-team"></select></label><label>Battle mode<select id="build-mode"><option value="epic">Epic</option><option value="standard">Standard</option><option value="ultimate">Ultimate</option></select></label></div><div id="build-comparison"></div><p class="helper">Gear comparisons are descriptive, not proof that a gear change caused the result. Opponents, levels and other factors may differ. A missing snapshot is not inferred from the current roster.</p></section>
+    </div>
+    <div id="view-session" class="dash-view" hidden><section class="panel"><div class="section-head"><div><div class="eyebrow">PLAN / GRIND</div><h2>Grinding session planner</h2><p>Build a time-limited roster rotation based on logged performance.</p></div></div><div class="tracker-form"><div class="entry-grid"><label>Session length (minutes)<input id="session-minutes" type="number" min="1" max="720" step="1" value="60"></label><label>Minimum timed runs per team/mode<input id="session-sample" type="number" min="1" max="100" step="1" value="3"></label><label>Evidence season<select id="session-season"></select></label><label>Allowed battle mode<select id="session-mode"><option value="all">Best recorded mode</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label></div><label class="check-label"><input id="session-retest" type="checkbox" checked> Include Retest teams</label><div class="entry-grid"><label>Minimum completion rate (%)<input id="session-completion" type="number" min="0" max="100" step="1" value="0"></label><label>Planning objective<select id="session-objective"><option value="br">Maximise expected BR within budget</option><option value="eff">Highest BR/min first</option></select></label></div><button class="action primary" id="session-generate" type="button">Generate rotation</button></div><div id="session-results"></div><p class="helper">Uses only timed runs matching the team's current build, uses the selected planning objective and minimum completion threshold. One attempt per team per rotation. Time is rounded up to whole minutes for optimisation; no energy tracking or gear-switching simulation. Projections are averages, not guarantees.</p></section></div>
+    <div id="view-insights" class="dash-view" hidden><section class="panel"><div class="section-head"><div><div class="eyebrow">SEASONS / FORECAST</div><h2>Top 1% cutoff forecast</h2><p>Project the highest Top 2% BR using your saved leaderboard checkpoints.</p></div></div><div class="entry-grid filters"><label>Expected season closing time (local)<input id="forecast-end" type="datetime-local"></label><label>Safety margin (BR)<input id="forecast-margin" type="number" min="0" max="1000000000" step="10000" value="300000"></label></div><div id="forecast-output"></div><p class="helper">Requires at least three distinct cutoff observations spanning 24 hours. Uses a linear least-squares slope, anchored at the latest checkpoint; negative growth is treated as zero. Late-season surges may invalidate the projection. Confirm the actual in-game closing time.</p></section>
+      <section class="panel season-panel"><div class="section-head"><div><h2>Season comparison</h2><p>Compare archived results and the current season using your recorded data.</p></div></div><div class="table-wrap"><table class="tracker-table"><thead><tr><th>Season</th><th>BR</th><th>Rank</th><th>Cutoff</th><th>Logged BR</th><th>Attempts</th><th>Complete</th><th>BR/min</th></tr></thead><tbody id="season-compare"></tbody></table></div><p class="helper">Archived BR and rank come from your final snapshot; current BR comes from the calculator. Logged BR may differ from the leaderboard total. A missing cutoff or rank remains unknown.</p></section></div>
+    <div id="view-inventory" class="dash-view" hidden>
+      <section class="panel"><div class="section-head"><div><div class="eyebrow">ROSTER / COLLECTION</div><h2>Character &amp; gear inventory</h2><p>Track ownership, levels, promotions, evolution and gear upgrades separately from proposed team builds.</p></div><button class="action" id="inventory-import" type="button">Import from saved teams</button></div>
+      <p class="helper">Import adds missing entries as unverified, using proposed character names and elites; gear upgrades and levels are left unknown. Existing records are not overwritten.</p>
+      <div class="tracker-kpis" id="inventory-kpis"></div><div class="actions sync-actions"><label class="check-label"><input type="checkbox" id="inventory-auto-sync" checked> Sync confirmed inventory changes to current teams</label><button type="button" class="action" id="inventory-sync-now">Sync all owned items</button></div><p class="helper">Only known values on confirmed owned items are applied. Name changes update exact prior references; no gear is equipped automatically.</p>
+      <form id="inventory-form" class="tracker-form"><h3 id="inventory-heading">Add inventory item</h3><div class="entry-grid"><label>Item type<select id="inventory-type"><option value="character">Character</option><option value="gear">Gear</option></select></label><label>Name / variant<input id="inventory-name" required maxlength="120" placeholder="e.g. Lord Joker"></label><label>Ownership<select id="inventory-owned"><option value="owned">Owned</option><option value="unverified">Unverified</option><option value="wanted">Not owned / wanted</option></select></label><label id="inventory-elite-wrap">Elite (0–10)<input id="inventory-elite" type="number" min="0" max="10" step="1" placeholder="Unknown"></label><label id="inventory-level-wrap">Level (1–60)<input id="inventory-level" type="number" min="1" max="60" step="1" placeholder="Unknown"></label><label id="inventory-evolved-wrap" hidden>Evolution<select id="inventory-evolved"><option value="unknown">Unknown</option><option value="unevolved">Unevolved</option><option value="evolved">Evolved</option></select></label><label id="inventory-upgrade-wrap" hidden>Upgrade (+0–10)<input id="inventory-upgrade" type="number" min="0" max="10" step="1" placeholder="Unknown"></label></div><label>Notes<textarea id="inventory-notes" rows="2" maxlength="1000" placeholder="Acquisition, copy count, upgrade costs, etc."></textarea></label><div class="actions"><button type="submit" class="action primary">Save item</button><button type="button" class="action" id="inventory-cancel" hidden>Cancel edit</button></div></form>
+      <div class="entry-grid filters"><label>Search<input id="inventory-search" type="search" placeholder="Name or variant"></label><label>Type<select id="inventory-filter"><option value="all">All items</option><option value="character">Characters</option><option value="gear">Gear</option></select></label><label>Ownership<select id="inventory-ownership"><option value="all">All statuses</option><option value="owned">Owned</option><option value="unverified">Unverified</option><option value="wanted">Wanted</option></select></label></div><div id="inventory-list" class="team-grid"></div><p class="helper">Team assignments match exact item names (case-insensitive). Confirmed inventory changes can synchronise current team builds; historical logs remain unchanged.</p></section>
+    </div>
+    <div id="view-advisor" class="dash-view" hidden><section class="panel"><div class="section-head"><div><div class="eyebrow">STRATEGY / INVESTMENT</div><h2>Upgrade advisor</h2><p>Identify test priorities and potential roster bottlenecks without assuming an upgrade guarantees better results.</p></div></div><div class="entry-grid filters"><label>Evidence season<select id="advisor-season"></select></label><label>Battle mode<select id="advisor-mode"><option value="epic">Epic</option><option value="standard">Standard</option><option value="ultimate">Ultimate</option></select></label><label>Minimum attempts<input id="advisor-min" type="number" min="1" max="100" step="1" value="5"></label></div><div id="advisor-output"></div><h3>Owned upgrade candidates</h3><div id="advisor-gear"></div><p class="helper">Priorities use current-build results and verified inventory only. No predicted stat gains, costs or matchmaking changes are inferred. Check affordability and compare controlled tests before spending resources.</p></section></div>
+    <div id="view-opponents" class="dash-view" hidden><section class="panel"><div class="section-head"><div><div class="eyebrow">PERFORMANCE / MATCHUPS</div><h2>Opponent analysis</h2><p>Identify factions ending your ladders and the battle stages where you lose most often.</p></div></div><div class="entry-grid filters"><label>Season<select id="opponent-season"></select></label><label>Mode<select id="opponent-mode"><option value="all">All modes</option><option value="standard">Standard</option><option value="epic">Epic</option><option value="ultimate">Ultimate</option></select></label><label>Team<select id="opponent-team"></select></label></div><div class="tracker-kpis" id="opponent-kpis"></div><div class="analytics-grid"><article class="analysis-card"><h3>Defeats by faction</h3><div id="opponent-chart"></div></article><article class="analysis-card"><h3>Failure stage</h3><div id="stage-chart"></div></article></div><h3>Recorded matchups</h3><div class="table-wrap"><table class="tracker-table"><thead><tr><th>Faction</th><th>Notable encounters</th><th>Failed ladders</th><th>Completed ladders</th></tr></thead><tbody id="opponent-table"></tbody></table></div><h3>Recent recorded defeats</h3><div id="opponent-details"></div><p class="helper">One opponent tag per ladder is not a count of every matchup. Untagged older logs are counted as unknown; edit them to classify. Failure stage assumes a ladder ends at the first loss.</p></section></div>
+  </main>
+</body>
+</html>
