@@ -96,3 +96,7 @@ Added a 16px top margin to the Open promotion simulator button in Upgrade impact
 ## V10.6 — Adaptive navigation
 
 At viewport widths above 900px, the grouped desktop sidebar can collapse to icons. At 900px or below, a fixed bottom bar provides four shortcuts and a More sheet with all 17 sections. Customise the four shortcuts from the More sheet; preferences are device-local (`injustice-dashboard:navigation:v1`), separate from dashboard records and not included in JSON backups. Existing calculator and dashboard storage keys are unchanged. Keep the existing `vendor/` directory with D3.js and replace the changed application files at the same URL. Export a backup before upgrading. No new dependencies. The service worker cache is `injustice-dashboard-v10.6-shell`.
+
+## V10.6.2 — Matchmaking field styling
+
+Based on the confirmed V10.6 release (not the cancelled V10.6.1 patch). The promotion simulator, history selector and optimal team builder now use the Battle Timer field style, 8px label spacing, 16px field gaps and responsive stacking. No calculation or storage changes. Keep your existing vendor directory; replace files at the same URL. Cache: `injustice-dashboard-v10.6.2-shell`.

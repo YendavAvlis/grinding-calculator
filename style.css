@@ -685,3 +685,62 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   #mobile-menu[open] {animation:menu-in .18s ease-out;}
   @keyframes menu-in {from {opacity:0;transform:translateY(12px);} to {opacity:1;transform:translateY(0);}}
 }
+
+/* V10.6.2 — Matchmaking form consistency, scoped to the three requested panels. */
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) .entry-grid > label,
+#view-matchmaking .mm-history-panel .analysis-team-filter {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: .86rem;
+  font-weight: 650;
+}
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) input[type="number"],
+#view-matchmaking .mm-history-panel select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel-2);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+#view-matchmaking .mm-history-panel select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 40px;
+  background: var(--panel-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23aeb4bf' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+#view-matchmaking .mm-history-panel select option { background: var(--panel-2); color: var(--text); }
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) input[type="number"]:hover:not(:disabled),
+#view-matchmaking .mm-history-panel select:hover:not(:disabled) { border-color: #727987; }
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) input[type="number"]:focus-visible,
+#view-matchmaking .mm-history-panel select:focus-visible { border-color: #65da8c; outline: 2px solid #65da8c; outline-offset: 2px; }
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) input:disabled,
+#view-matchmaking .mm-history-panel select:disabled { opacity: .65; cursor: not-allowed; }
+#view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) .entry-grid { gap: 16px; }
+#view-matchmaking .mm-simulator-panel #sim-fields { gap: 16px; margin: 22px 0; }
+#view-matchmaking .mm-simulator-panel .mm-member { padding: 16px; gap: 16px; min-width: 0; }
+#view-matchmaking .mm-simulator-panel .mm-member h3 { margin: 0; overflow-wrap: anywhere; }
+#view-matchmaking .mm-simulator-panel .actions { gap: 12px; }
+#view-matchmaking .mm-simulator-panel .actions .action,
+#view-matchmaking .mm-builder-panel #builder-run { min-height: 46px; padding: 12px 14px; border-radius: 10px; font-size: .9rem; }
+#view-matchmaking .mm-builder-panel > .entry-grid,
+#view-matchmaking .mm-history-panel .analysis-team-filter { margin: 22px 0; }
+#view-matchmaking .mm-history-panel .analysis-team-filter { width: 100%; max-width: 400px; }
+@media (max-width: 540px) {
+  #view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) .entry-grid { grid-template-columns: minmax(0, 1fr); }
+  #view-matchmaking .mm-history-panel .analysis-team-filter { max-width: none; }
+  #view-matchmaking .mm-simulator-panel .actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  #view-matchmaking .mm-builder-panel #builder-run { width: 100%; }
+}
