@@ -1,0 +1,1222 @@
+{
+  "version": "11.1",
+  "reviewed": 56,
+  "catalogueCount": 144,
+  "note": "Selected passive summaries, not full descriptions; roles and points are heuristic. Missing profiles and unverified group membership are unknown. Conditional effects are not guaranteed. No combat or matchmaking stat changes. Some tags are deliberately incomplete (Justice League membership in particular).",
+  "groupSource": "https://injustice-mobile.fandom.com/wiki/Teams",
+  "profiles": {
+    "lord-joker/batman-ninja": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Specials gain splash damage for eligible Gunners; low enemy power favors his offense.",
+      "rules": [
+        {
+          "target": "group:gunner",
+          "points": 4,
+          "reason": "Gunner specials gain splash damage"
+        },
+        {
+          "target": "id:nightwing/batman-ninja",
+          "points": 3,
+          "reason": "Tag-in drain helps establish low-power damage condition"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Joker/Batman_Ninja"
+    },
+    "catwoman/batman-ninja": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Tag-in Rage enhances attacks and drains power; Ninja allies enable a conditional rescue.",
+      "rules": [
+        {
+          "target": "group:ninja",
+          "points": 4,
+          "reason": "Ninja ally can enable rescue (conditional)"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Catwoman/Batman_Ninja"
+    },
+    "nightwing/batman-ninja": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Team tag-ins drain opposing power; Ninja allies can benefit from blocking.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Tag-in power drain"
+        },
+        {
+          "target": "group:ninja",
+          "points": 2,
+          "reason": "Ninja-specific blocking benefit"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Nightwing/Batman_Ninja"
+    },
+    "batman/batman-ninja": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Becomes more durable when outnumbered; Ninja teammates gain critical chance.",
+      "rules": [
+        {
+          "target": "group:ninja",
+          "points": 4,
+          "reason": "Ninja critical chance support"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Batman_Ninja"
+    },
+    "batman/flashpoint": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Flashpoint teammates benefit from boosted critical damage; Batman can suppress healing.",
+      "rules": [
+        {
+          "target": "group:flashpoint",
+          "points": 4,
+          "reason": "Critical damage amplification"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Flashpoint"
+    },
+    "aquaman/flashpoint": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Water shield offers defensive value to Flashpoint allies; strong multi-hit special.",
+      "rules": [
+        {
+          "target": "group:flashpoint",
+          "points": 4,
+          "reason": "Water shield protection (conditional)"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Aquaman/Flashpoint"
+    },
+    "deathstroke/flashpoint": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Flashpoint allies enhance his combo ender and assist special attacks.",
+      "rules": [
+        {
+          "target": "group:flashpoint",
+          "points": 4,
+          "reason": "Additional offensive assists"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deathstroke/Flashpoint"
+    },
+    "hawkgirl/blackest-night": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Enables resurrection for Blackest Night allies; gains health from knockouts.",
+      "rules": [
+        {
+          "target": "group:blackest-night",
+          "points": 4,
+          "reason": "Resurrection protection"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Hawkgirl/Blackest_Night"
+    },
+    "batman/blackest-night": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Blackest Night allies benefit from block-breaking attacks.",
+      "rules": [
+        {
+          "target": "group:blackest-night",
+          "points": 4,
+          "reason": "Block-break chance"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Blackest_Night"
+    },
+    "the-flash/blackest-night": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Blackest Night allies convert incoming DOT to health and power; Flash revives at full health when a resurrection effect is supplied.",
+      "rules": [
+        {
+          "target": "group:blackest-night",
+          "points": 4,
+          "reason": "DOT conversion into health and power"
+        },
+        {
+          "target": "id:hawkgirl/blackest-night",
+          "points": 2,
+          "reason": "Resurrection complements his survival passive"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Flash/Blackest_Night"
+    },
+    "superman/blackest-night": {
+      "roles": [
+        "utility",
+        "carry",
+        "support"
+      ],
+      "passive": "Protects Blackest Night allies against unblockable effects; specials apply necrotic damage.",
+      "rules": [
+        {
+          "target": "group:blackest-night",
+          "points": 4,
+          "reason": "Block-break immunity"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/Blackest_Night"
+    },
+    "harley-quinn/arkham": {
+      "roles": [
+        "support"
+      ],
+      "passive": "Provides team health and gives Arkham allies a chance to break block on SP2.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team health buff"
+        },
+        {
+          "target": "group:arkham",
+          "points": 4,
+          "reason": "Arkham SP2 block-break chance"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Harley_Quinn/Arkham"
+    },
+    "batgirl/arkham-knight": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Can intervene to prevent a KO for each Arkham ally.",
+      "rules": [
+        {
+          "target": "group:arkham",
+          "points": 4,
+          "reason": "One rescue per Arkham ally"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batgirl/Arkham_Knight"
+    },
+    "bane/arkham-origins": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "At low health grants power to Arkham allies.",
+      "rules": [
+        {
+          "target": "group:arkham",
+          "points": 3,
+          "reason": "Conditional team power gain"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Bane/Arkham_Origins"
+    },
+    "killer-croc/arkham": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Armor can build through Arkham ally special attacks and his tag-ins.",
+      "rules": [
+        {
+          "target": "group:arkham",
+          "points": 3,
+          "reason": "Ally specials help build armor"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Killer_Croc/Arkham"
+    },
+    "catwoman/arkham-knight": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Bleed damage improves with Arkham Knight teammates (not every Arkham variant).",
+      "rules": [
+        {
+          "target": "group:arkham-knight",
+          "points": 4,
+          "reason": "Arkham Knight-specific bleed boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Catwoman/Arkham_Knight"
+    },
+    "batman/arkham-knight": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Chooses combat buffs at match start; versatile defensive and offensive options.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Arkham_Knight"
+    },
+    "harley-quinn/arkham-knight": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Can interfere with incoming opponents; a Joker ally KO can grant her power.",
+      "rules": [
+        {
+          "target": "group:joker",
+          "points": 2,
+          "reason": "Power gain after Joker KO (conditional)"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Harley_Quinn/Arkham_Knight"
+    },
+    "the-arkham-knight/arkham-knight": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Enhanced combo ender and powerful drone-assisted SP2; does not qualify as a Gunner.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Arkham_Knight/Arkham_Knight"
+    },
+    "superman/red-son": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Team basic damage increases with Red Son count, including non-Red Son beneficiaries.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team basic damage boost"
+        },
+        {
+          "target": "group:red-son",
+          "points": 2,
+          "reason": "Extra Red Son teammate scales the boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/Red_Son"
+    },
+    "wonder-woman/red-son": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Team power generation scales with the number of Red Son cards.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team power generation"
+        },
+        {
+          "target": "group:red-son",
+          "points": 2,
+          "reason": "Extra Red Son teammate scales power generation"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Wonder_Woman/Red_Son"
+    },
+    "green-lantern/red-son": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Red Son allies gain protection against crits and stuns.",
+      "rules": [
+        {
+          "target": "group:red-son",
+          "points": 4,
+          "reason": "Crit and stun protection"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Lantern/Red_Son"
+    },
+    "batman/red-son": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Red Son allies gain SP1 block-break chance.",
+      "rules": [
+        {
+          "target": "group:red-son",
+          "points": 3,
+          "reason": "SP1 block-break support"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Red_Son"
+    },
+    "deathstroke/red-son": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Attack speed scales with Red Son count and benefits the team.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team attack speed"
+        },
+        {
+          "target": "group:red-son",
+          "points": 2,
+          "reason": "Extra Red Son teammate scales speed"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deathstroke/Red_Son"
+    },
+    "solomon-grundy/red-son": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Team health increases with Red Son count.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team health"
+        },
+        {
+          "target": "group:red-son",
+          "points": 2,
+          "reason": "Extra Red Son teammate scales health"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Solomon_Grundy/Red_Son"
+    },
+    "jessica-cruz/rebirth": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Other Green Lantern cards extend her SP2 attack sequence.",
+      "rules": [
+        {
+          "target": "group:green-lantern",
+          "points": 4,
+          "reason": "Extra SP2 attacks for Jessica Cruz"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Lantern/Jessica_Cruz_Rebirth"
+    },
+    "wonder-woman/600": {
+      "roles": [
+        "support",
+        "carry"
+      ],
+      "passive": "Increases damage and power generation for female teammates.",
+      "rules": [
+        {
+          "target": "group:female",
+          "points": 4,
+          "reason": "Female ally damage and power generation"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Wonder_Woman/600"
+    },
+    "harley-quinn/animated": {
+      "roles": [
+        "support"
+      ],
+      "passive": "Team damage and power generation are increased; Joker cards receive enhanced benefits.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team damage and power generation"
+        },
+        {
+          "target": "group:joker",
+          "points": 3,
+          "reason": "Enhanced Joker bonus"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Harley_Quinn/Animated"
+    },
+    "green-lantern/regime": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Improves team power generation.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Power generation support"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Lantern/Regime"
+    },
+    "green-lantern/john-stewart": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "At low health a teammate receives a short protective barrier.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Emergency barrier (conditional)"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Lantern/John_Stewart"
+    },
+    "batgirl/prime": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Team begins with additional power.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Starting power"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batgirl/Prime"
+    },
+    "hawkgirl/prime": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Reduces the team tag cooldown; improves tag-based strategies.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Faster tag cycling"
+        },
+        {
+          "target": "group:tag-trigger",
+          "points": 2,
+          "reason": "More opportunities for tag-triggered effects"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Hawkgirl/Prime"
+    },
+    "bane/luchador": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Tag-in can stun and boost his damage; suited to burst attacks.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Bane/Luchador"
+    },
+    "killer-frost/prime": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Suppresses opposing power generation while present on the team.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Enemy power suppression benefits allies"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Killer_Frost/Prime"
+    },
+    "killer-frost/regime": {
+      "roles": [
+        "utility"
+      ],
+      "passive": "Deep freeze reduces enemy combat effectiveness and healing.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Killer_Frost/Regime"
+    },
+    "batman/prime": {
+      "roles": [
+        "support",
+        "carry"
+      ],
+      "passive": "Provides a general damage bonus to the team.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Team damage boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Prime"
+    },
+    "lex-luthor/krypto": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Provides extra team health; SP1 drains power.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Team health buff"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Lex_Luthor/Krypto"
+    },
+    "the-flash/earth-2": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Tag-in stun can trigger when Earth 2 allies enter.",
+      "rules": [
+        {
+          "target": "group:earth-2",
+          "points": 4,
+          "reason": "Tag-triggered stun through Earth 2 allies"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Flash/Earth_2"
+    },
+    "hawkgirl/earth-2": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Specials and combo ender can stun; favors stun-oriented allies.",
+      "rules": [
+        {
+          "target": "id:the-flash/earth-2",
+          "points": 4,
+          "reason": "Flash tag-in stun complements stun-based offense"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Hawkgirl/Earth_2"
+    },
+    "solomon-grundy/earth-2": {
+      "roles": [
+        "utility",
+        "support"
+      ],
+      "passive": "Enemy power suppression and damage over time help control opponents.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Enemy power suppression"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Solomon_Grundy/Earth_2"
+    },
+    "deadshot/suicide-squad": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Can assist Suicide Squad allies with block disruption; strong special offense.",
+      "rules": [
+        {
+          "target": "group:suicide-squad",
+          "points": 4,
+          "reason": "Squad special block-break assist"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deadshot/Suicide_Squad"
+    },
+    "harley-quinn/suicide-squad": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "SP2 options improve with particular Suicide Squad partners.",
+      "rules": [
+        {
+          "target": "id:deadshot/suicide-squad",
+          "points": 4,
+          "reason": "Improved bomb option"
+        },
+        {
+          "target": "group:squad-joker",
+          "points": 4,
+          "reason": "Joker attack assist option"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Harley_Quinn/Suicide_Squad"
+    },
+    "the-joker/suicide-squad": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Defensive damage reduction and offensive specials; Deadshot can improve special block-break potential.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Joker/Suicide_Squad"
+    },
+    "wally-west/rebirth": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Special evasion benefits from eligible Rebirth or Flash allies; reported bugs limit some power bonuses.",
+      "rules": [
+        {
+          "target": "group:wally-eligible",
+          "points": 3,
+          "reason": "Additional evasion compatibility"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Flash/Wally_West_Rebirth"
+    },
+    "raven/rebirth": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Can steal enemy power on tag-in when the opponent has more power; prior drain can prevent activation.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Raven/Rebirth"
+    },
+    "green-arrow/rebirth": {
+      "roles": [
+        "utility"
+      ],
+      "passive": "Tag-in can drain power; not counted for Wally West’s reported Rebirth interaction.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Arrow/Rebirth"
+    },
+    "wonder-woman/new-52": {
+      "roles": [
+        "carry",
+        "support"
+      ],
+      "passive": "Special attacks can distribute power to Justice League allies.",
+      "rules": [
+        {
+          "target": "group:justice-league",
+          "points": 3,
+          "reason": "Special-based power sharing"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Wonder_Woman/New_52"
+    },
+    "shazam/new-52": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Defense support for eligible Justice League or New 52 allies depends on evolved passive upgrades.",
+      "rules": [
+        {
+          "target": "group:shazam-eligible",
+          "points": 2,
+          "reason": "Conditional defense support; verify passive upgrades"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Shazam/New_52"
+    },
+    "superman/injustice-2": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Can absorb an incoming special while his defensive passive is active.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/Injustice_2"
+    },
+    "aquaman/injustice-2": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Can redirect damage-over-time effects through special attacks.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Aquaman/Injustice_2"
+    },
+    "the-joker/arkham-origins": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "His poison damage increases with each Arkham ally.",
+      "rules": [
+        {
+          "target": "group:arkham",
+          "points": 4,
+          "reason": "Arkham ally increases poison damage"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Joker/Arkham_Origins"
+    },
+    "deadshot/arkham-origins": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Specials deal area damage; can drain opposing power from the sidelines.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deadshot/Arkham_Origins"
+    },
+    "doomsday/prime": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "Regains health after knocking out an opponent.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Doomsday/Prime"
+    },
+    "batgirl/cassandra-cain": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Tag-in attack damages the opponent based on their current health.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batgirl/Cassandra_Cain"
+    },
+    "the-merciless/metal": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Builds armor through special attacks; defensive value is conditional.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Ares/The_Merciless_Metal"
+    },
+    "batman/arkham-origins": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Starts the battle with two bars of power, enabling an immediate special.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman/Arkham_Origins"
+    }
+  },
+  "groups": {
+    "aquaman/prime": [],
+    "aquaman/flashpoint": [
+      "flashpoint"
+    ],
+    "aquaman/injustice-2": [
+      "injustice-2",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "aquaman/regime": [],
+    "ares/prime": [],
+    "bane/prime": [],
+    "bane/arkham-origins": [
+      "arkham"
+    ],
+    "bane/knightfall": [],
+    "bane/luchador": [
+      "tag-trigger"
+    ],
+    "bane/regime": [],
+    "batgirl/prime": [
+      "female"
+    ],
+    "batgirl/arkham-knight": [
+      "arkham",
+      "arkham-knight",
+      "female"
+    ],
+    "batgirl/cassandra-cain": [
+      "female",
+      "tag-trigger"
+    ],
+    "batman/prime": [],
+    "batman/arkham-knight": [
+      "arkham",
+      "arkham-knight"
+    ],
+    "batman/arkham-origins": [
+      "arkham"
+    ],
+    "batman/batman-ninja": [
+      "ninja",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "batman/beyond": [],
+    "batman/blackest-night": [
+      "blackest-night",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "batman/dawn-of-justice": [],
+    "batman/flashpoint": [
+      "flashpoint",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "batman/gaslight": [],
+    "batman/insurgency": [],
+    "batman/red-son": [
+      "red-son",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "batman/beyond-animated": [],
+    "black-adam/prime": [],
+    "black-adam/kahndaq": [],
+    "black-adam/new-52": [
+      "new-52",
+      "shazam-eligible"
+    ],
+    "black-adam/regime": [],
+    "catwoman/prime": [
+      "female"
+    ],
+    "catwoman/ame-comi": [
+      "female"
+    ],
+    "catwoman/arkham-knight": [
+      "arkham",
+      "arkham-knight",
+      "female"
+    ],
+    "catwoman/batman-ninja": [
+      "ninja",
+      "female",
+      "tag-trigger"
+    ],
+    "catwoman/batman-returns": [
+      "female"
+    ],
+    "catwoman/regime": [
+      "female"
+    ],
+    "cyborg/prime": [],
+    "cyborg/regime": [],
+    "cyborg/teen-titans": [],
+    "darkseid/prime": [],
+    "darkseid/apokolips": [],
+    "deadshot/arkham-origins": [
+      "arkham",
+      "gunner"
+    ],
+    "deadshot/suicide-squad": [
+      "suicide-squad",
+      "gunner"
+    ],
+    "deathstroke/prime": [
+      "gunner"
+    ],
+    "deathstroke/arkham-origins": [
+      "arkham",
+      "gunner"
+    ],
+    "deathstroke/flashpoint": [
+      "flashpoint",
+      "gunner"
+    ],
+    "deathstroke/insurgency": [
+      "gunner"
+    ],
+    "deathstroke/red-son": [
+      "red-son",
+      "gunner"
+    ],
+    "doomsday/prime": [],
+    "doomsday/blackest-night": [
+      "blackest-night"
+    ],
+    "doomsday/containment": [],
+    "doomsday/regime": [],
+    "general-zod/man-of-steel": [],
+    "green-arrow/prime": [],
+    "green-arrow/arrow": [],
+    "green-arrow/insurgency": [],
+    "green-arrow/rebirth": [
+      "rebirth",
+      "tag-trigger"
+    ],
+    "green-lantern/prime": [
+      "green-lantern"
+    ],
+    "green-lantern/john-stewart": [
+      "green-lantern"
+    ],
+    "green-lantern/new-52": [
+      "new-52",
+      "green-lantern",
+      "shazam-eligible"
+    ],
+    "green-lantern/red-son": [
+      "red-son",
+      "green-lantern"
+    ],
+    "green-lantern/regime": [
+      "green-lantern"
+    ],
+    "hal-jordan/red-lantern": [
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "hal-jordan/yellow-lantern": [],
+    "harley-quinn/prime": [
+      "gunner",
+      "female"
+    ],
+    "harley-quinn/animated": [
+      "gunner",
+      "female"
+    ],
+    "harley-quinn/arkham": [
+      "arkham",
+      "gunner",
+      "female"
+    ],
+    "harley-quinn/arkham-knight": [
+      "arkham",
+      "arkham-knight",
+      "gunner",
+      "female"
+    ],
+    "harley-quinn/insurgency": [
+      "gunner",
+      "female"
+    ],
+    "harley-quinn/suicide-squad": [
+      "suicide-squad",
+      "gunner",
+      "female"
+    ],
+    "hawkgirl/prime": [
+      "female"
+    ],
+    "hawkgirl/blackest-night": [
+      "blackest-night",
+      "female"
+    ],
+    "hawkgirl/earth-2": [
+      "earth-2",
+      "female"
+    ],
+    "hawkgirl/regime": [
+      "female",
+      "tag-trigger"
+    ],
+    "jessica-cruz/rebirth": [
+      "rebirth",
+      "green-lantern",
+      "female",
+      "justice-league",
+      "shazam-eligible",
+      "wally-eligible"
+    ],
+    "killer-croc/arkham": [
+      "arkham"
+    ],
+    "killer-frost/prime": [
+      "female"
+    ],
+    "killer-frost/regime": [
+      "female"
+    ],
+    "lex-luthor/prime": [],
+    "lex-luthor/insurgency": [],
+    "lex-luthor/krypto": [],
+    "lobo/prime": [
+      "gunner"
+    ],
+    "lobo/bounty-hunter": [
+      "gunner"
+    ],
+    "lord-joker/batman-ninja": [
+      "ninja",
+      "gunner",
+      "joker"
+    ],
+    "martian-manhunter/prime": [],
+    "martian-manhunter/blackest-night": [
+      "blackest-night"
+    ],
+    "nightwing/prime": [],
+    "nightwing/batman-ninja": [
+      "ninja"
+    ],
+    "nightwing/new-52": [
+      "new-52",
+      "shazam-eligible",
+      "tag-trigger"
+    ],
+    "nightwing/regime": [],
+    "raven/prime": [
+      "female"
+    ],
+    "raven/rebirth": [
+      "rebirth",
+      "female",
+      "wally-eligible",
+      "tag-trigger"
+    ],
+    "raven/regime": [
+      "female"
+    ],
+    "raven/teen-titans": [
+      "female"
+    ],
+    "reverse-flash/reverse-flash": [],
+    "scorpion/klassic": [],
+    "scorpion/mortal-kombat": [],
+    "scorpion/mortal-kombat-x": [],
+    "shazam/prime": [],
+    "shazam/new-52": [
+      "new-52",
+      "shazam-eligible"
+    ],
+    "sinestro/prime": [],
+    "sinestro/antimatter": [],
+    "sinestro/green-lantern": [
+      "green-lantern"
+    ],
+    "sinestro/regime": [],
+    "solomon-grundy/prime": [],
+    "solomon-grundy/boss": [],
+    "solomon-grundy/earth-2": [
+      "earth-2"
+    ],
+    "solomon-grundy/red-son": [
+      "red-son"
+    ],
+    "solomon-grundy/regime": [],
+    "static/prime": [],
+    "superman/prime": [],
+    "superman/blackest-night": [
+      "blackest-night"
+    ],
+    "superman/dawn-of-justice": [],
+    "superman/godfall": [],
+    "superman/injustice-2": [
+      "injustice-2",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "superman/man-of-steel": [],
+    "superman/new-52": [
+      "new-52",
+      "shazam-eligible"
+    ],
+    "superman/prison": [],
+    "superman/red-son": [
+      "red-son",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "superman/regime": [],
+    "the-arkham-knight/arkham-knight": [
+      "arkham",
+      "arkham-knight"
+    ],
+    "the-batman-who-laughs/metal": [],
+    "the-flash/prime": [
+      "wally-eligible"
+    ],
+    "the-flash/blackest-night": [
+      "blackest-night",
+      "wally-eligible"
+    ],
+    "the-flash/earth-2": [
+      "earth-2",
+      "wally-eligible",
+      "tag-trigger"
+    ],
+    "the-flash/elseworld": [
+      "wally-eligible"
+    ],
+    "the-flash/metahuman": [
+      "wally-eligible"
+    ],
+    "the-flash/new-52": [
+      "new-52",
+      "shazam-eligible",
+      "wally-eligible"
+    ],
+    "the-flash/regime": [
+      "wally-eligible"
+    ],
+    "the-joker/prime": [
+      "gunner",
+      "joker"
+    ],
+    "the-joker/arkham-origins": [
+      "arkham",
+      "gunner",
+      "joker"
+    ],
+    "the-joker/insurgency": [
+      "gunner",
+      "joker"
+    ],
+    "the-joker/suicide-squad": [
+      "suicide-squad",
+      "gunner",
+      "joker",
+      "squad-joker"
+    ],
+    "the-joker/the-killing-joke": [
+      "gunner",
+      "joker"
+    ],
+    "the-joker-unhinged/suicide-squad": [
+      "suicide-squad",
+      "gunner",
+      "joker",
+      "squad-joker"
+    ],
+    "the-merciless/metal": [],
+    "wally-west/rebirth": [
+      "rebirth",
+      "wally-eligible"
+    ],
+    "wonder-woman/prime": [
+      "female",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "wonder-woman/600": [
+      "female",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "wonder-woman/dawn-of-justice": [
+      "female",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "wonder-woman/new-52": [
+      "new-52",
+      "female",
+      "justice-league",
+      "shazam-eligible"
+    ],
+    "wonder-woman/red-son": [
+      "red-son",
+      "female"
+    ],
+    "wonder-woman/regime": [
+      "female"
+    ],
+    "zatanna/prime": [
+      "female"
+    ],
+    "zod/prime": []
+  }
+}
