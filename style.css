@@ -495,3 +495,118 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   .mobile-shortcuts button { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px; min-height:56px; padding:7px 3px; }
   .mobile-shortcuts .nav-icon { width:20px; height:20px; }
 }
+
+/* V10.5.3 — Battle Timer layout (scoped to this view) */
+#view-timer .timer-settings {
+  gap: 16px;
+  margin: 22px 0;
+}
+#view-timer .timer-settings label {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: .86rem;
+  font-weight: 650;
+}
+#view-timer .timer-settings select {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 40px 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23aeb4bf' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+#view-timer .timer-settings select option { background: var(--panel-2); color: var(--text); }
+#view-timer .timer-settings select:hover:not(:disabled) { border-color: #727987; }
+#view-timer .timer-settings select:focus-visible { border-color: #65da8c; outline: 2px solid #65da8c; outline-offset: 2px; }
+#view-timer .timer-settings select:disabled { opacity: .65; cursor: not-allowed; }
+#view-timer .timer-face { margin: 0 0 20px; }
+#view-timer .timer-controls,
+#view-timer .timer-transfer { display: grid; gap: 12px; }
+#view-timer .timer-controls { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+#view-timer .timer-transfer { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border); }
+#view-timer .timer-controls .action,
+#view-timer .timer-transfer .action { min-height: 46px; padding: 12px 10px; border-radius: 10px; font-size: .9rem; }
+#view-timer .timer-transfer + .helper { margin-top: 18px; }
+@media (max-width: 540px) {
+  #view-timer .timer-settings { grid-template-columns: minmax(0, 1fr); }
+  #view-timer .timer-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 380px) {
+  #view-timer .timer-transfer { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* V10.5.4 — recorded ladders and requested analytics/activity filters. */
+#view-battles :is(.bulk-tools, .filters) label, #view-analytics > .panel:first-child > .analysis-team-filter, #view-activity .analysis-team-filter {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+  color: var(--muted);
+  font-size: .86rem;
+  font-weight: 650;
+}
+#view-battles :is(.bulk-tools, .filters) select, #view-analytics > .panel:first-child > .analysis-team-filter select, #view-activity .analysis-team-filter select {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 40px 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--panel-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%23aeb4bf' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 12px center;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+#view-battles :is(.bulk-tools, .filters) select option, #view-analytics > .panel:first-child > .analysis-team-filter select option, #view-activity .analysis-team-filter select option { background: var(--panel-2); color: var(--text); }
+#view-battles :is(.bulk-tools, .filters) select:hover:not(:disabled), #view-analytics > .panel:first-child > .analysis-team-filter select:hover:not(:disabled), #view-activity .analysis-team-filter select:hover:not(:disabled) { border-color: #727987; }
+#view-battles :is(.bulk-tools, .filters) select:focus-visible, #view-analytics > .panel:first-child > .analysis-team-filter select:focus-visible, #view-activity .analysis-team-filter select:focus-visible { border-color: #65da8c; outline: 2px solid #65da8c; outline-offset: 2px; }
+#view-battles :is(.bulk-tools, .filters) select:disabled, #view-analytics > .panel:first-child > .analysis-team-filter select:disabled, #view-activity .analysis-team-filter select:disabled { opacity: .65; cursor: not-allowed; }
+
+#view-battles .filters,
+#view-battles .bulk-tools .entry-grid { gap: 16px; }
+#view-battles .filters { margin: 16px 0; }
+#view-battles .bulk-tools { margin: 22px 0; padding: 18px; }
+#view-battles .bulk-tools > .entry-grid { margin: 20px 0; }
+#view-battles :is(.bulk-tools, .filters) input:not([type=checkbox]) {
+  display: block; width: 100%; min-width: 0; min-height: 48px;
+  padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px;
+  background: var(--panel-2); color: var(--text); font: inherit; font-size: 1rem; font-weight: 500;
+}
+#view-battles :is(.bulk-tools, .filters) input:focus-visible { border-color: #65da8c; outline: 2px solid #65da8c; outline-offset: 2px; }
+#view-battles .bulk-tools > .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+#view-battles .bulk-tools > .actions > .action,
+#view-battles .roster-toolbar > .action,
+#view-activity #activity-export { min-height: 46px; padding: 12px 14px; border-radius: 10px; font-size: .9rem; }
+#view-battles .bulk-tools > .actions > .action { flex: 1 1 135px; min-width: 0; }
+#view-battles .bulk-tools > .entry-grid + .actions { padding-top: 16px; border-top: 1px solid var(--border); }
+#view-battles .bulk-tools > .helper { margin-top: 18px; }
+#view-battles #bulk-count { margin: 8px 0 16px; color: var(--muted); font-size: .9rem; }
+#view-analytics > .panel:first-child > .analysis-team-filter,
+#view-activity .analysis-team-filter { width: 100%; max-width: 400px; margin: 22px 0; }
+@media (max-width: 540px) {
+  #view-battles :is(.bulk-tools .entry-grid, .filters) { grid-template-columns: minmax(0, 1fr); }
+  #view-battles .bulk-tools { padding: 14px; }
+  #view-battles .bulk-tools > .actions { display: grid; grid-template-columns: minmax(0, 1fr); }
+  #view-analytics > .panel:first-child > .analysis-team-filter,
+  #view-activity .analysis-team-filter { max-width: none; }
+}
+
+/* V10.5.5 — Promotion simulator button spacing. */
+#view-impact #impact-simulator { margin-top: 16px; }

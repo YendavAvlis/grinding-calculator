@@ -80,3 +80,15 @@ Inline SVG icons on the four mobile shortcuts and all desktop navigation buttons
 
 ## V10.5.2 — Stacked navigation icons
 Desktop and mobile navigation icons sit above their labels, with a 6px gap. Update the application files in place, preserving vendor/ and local data.
+
+## V10.5.3 — Battle Timer UI
+Scoped timer styles: 16px field gaps, 8px label spacing, dark dropdowns with chevrons, 12px button gaps and separated logging actions. Mobile fields stack and timer buttons form two columns. Timer logic, storage keys and D3 integration unchanged. Preserve the existing vendor/ directory.
+
+
+## V10.5.4 — Recorded ladder and filter UI
+
+Scoped CSS refinement matching V10.5.3 Battle Timer: dark 48px selects with chevrons, 8px label gaps, 16px field gaps and 12px bulk action gaps. Applies to Battle log recorded-ladder filters and Manage recorded ladders, Performance analytics Team, and Activity history Filter. Bulk fields/buttons stack at narrow widths. No application logic or localStorage keys changed. Preserve your installed vendor/ directory; the upgrade does not contain it. PWA cache updated to v10.5.4.
+
+## V10.5.5 — Promotion simulator spacing
+
+Added a 16px top margin to the Open promotion simulator button in Upgrade impact. No functional changes. Keep the existing vendor directory and browser data.
