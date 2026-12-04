@@ -77,3 +77,6 @@ V10.1 tests: Chromium DOM interactions passed for blank/invalid stats, exact 120
 
 ## V10.5.1 — Navigation icons
 Inline SVG icons on the four mobile shortcuts and all desktop navigation buttons. No external icon library. Update index.html, style.css and sw.js at the same site address; preserve vendor/d3.min.js. The package version is 10.5.1; the compatible backup schema remains 10.5. Export a backup before updating.
+
+## V10.5.2 — Stacked navigation icons
+Desktop and mobile navigation icons sit above their labels, with a 6px gap. Update the application files in place, preserving vendor/ and local data.
