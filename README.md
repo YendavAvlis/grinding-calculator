@@ -104,3 +104,7 @@ Based on the confirmed V10.6 release (not the cancelled V10.6.1 patch). The prom
 ## V10.6.3 — Matchmaking styling delivery fix
 
 Based on V10.6.2. The page includes scoped critical form styles after its stylesheet and uses versioned asset URLs. The service worker precaches version-specific assets with cache reload and preserves browser localStorage. Deploy all patch files together; retain vendor/d3.min.js. Export a JSON backup first. Reopen online after deployment; no need to clear site storage.
+
+## V10.6.4 — Corrected ladder attribution
+
+Editing a ladder to change its team now asks whether the selected team's current build exactly matches the historical battle. Confirm to record a deep copy of that build; decline to retain an unknown build, without losing the team correction. Previously reassigned logs with unknown builds can be repaired by editing and saving again. Historical matchmaking power is never inferred from current stats. Current-build comparison explicitly reports excluded unknown and different builds. Uncheck Current builds only to include all matching team records. Editing does not alter calculator BR. Existing data keys and backup format are unchanged. Keep the existing D3 vendor folder.
