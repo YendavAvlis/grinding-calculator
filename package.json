@@ -1,1 +1,1 @@
-{"name":"injustice-dashboard","version":"10.4.0","private":true,"scripts":{"vendor:d3":"node vendor-d3.cjs"},"devDependencies":{"d3":"7.9.0"}}
+{"name":"injustice-dashboard","version":"10.5.0","private":true,"scripts":{"vendor:d3":"node vendor-d3.cjs"},"devDependencies":{"d3":"7.9.0"}}
