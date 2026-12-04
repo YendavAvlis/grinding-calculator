@@ -1,9 +1,30 @@
-# Injustice grinding dashboard — V10.1
+# Injustice grinding dashboard — V10.4
 
-## Upgrade from V10 (or V7–V9)
-1. Export a JSON backup in V9 and keep it safe.
+## V10.4: linked analytics and optional local D3 v7
+
+All V10.3 screens are retained. Analytics now has inclusive date and measured-power range filters shared by its charts and summary KPIs. Select a recorded date in the 12-week activity calendar to filter the charts; use Reset date and power filters to clear that selection. The gear/build comparison retains its own filters.
+
+New views: power vs BR/min scatter with least-squares trend (minimum five complete, nonconstant observations), activity calendar, BR/min box plots (minimum five timed attempts per mode), BR histogram, pairwise Pearson correlation matrix, grouped mode completion/win-rate bars, and radar comparison (Overview → Compare two teams). The radar's BR metrics are relative to the stronger of the selected teams, while rates use absolute percentages. No unrecorded duration, power or leaderboard BR is imputed. The trend describes correlation, not a causal optimum.
+
+### Enable D3.js on your computer (recommended before deployment)
+
+The modern D3 package was not retrievable in the development environment. The included `vendor/d3.min.js` is explicitly a placeholder, **not D3**. Everything except the D3-specific drag brush works through the native SVG fallback immediately. The D3 integration uses v7 scales, path generation, colour interpolation, quantiles, axes and the brush. Its actual D3 branch has not been browser-tested here.
+
+Open a terminal inside `grinding-calculator` with Node.js/npm and internet access, then run:
+
+```sh
+npm install
+npm run vendor:d3
+```
+
+The script copies pinned D3 v7.9.0 and its license from the installed package into `vendor/`. Reload and check Analytics → Linked analytics filters for the engine status. When D3 is present, the scatter chart also shows a draggable power-range brush; numeric filters are always available. No runtime CDN is required. Do not publish `node_modules/` or personal JSON backups. Upload the application files and the entire `vendor/` folder (including license) at the same paths on GitHub Pages; package.json and vendor-d3.cjs are development tools, not runtime dependencies. Existing browser storage keys are preserved. The service worker now pre-caches analytics.js and vendor/d3.min.js and uses the v10.4 cache identifier. Export a backup before upgrading. The standalone HTML distributed here uses native SVG fallback and does not include D3 or PWA installation files.
+
+Testing: automated Chromium with synthetic logs and simulated localStorage verified linked filters, invalid filters, trend, calendar selection, histogram counts, box plot thresholds, correlation, radar, mobile layout and V10.3 chart/timer/matchmaking regression workflows. Real D3 rendering and Android PWA caching/installation are not verified. Energy management remains excluded.
+
+## Upgrade from V10.1 (or V7–V10)
+1. Export a JSON backup in your installed version and keep it safe.
 2. Extract this ZIP. Replace the existing application files with all files in the `grinding-calculator` folder, at the same address/origin. Keep a copy of your old source if desired.
-3. Open the page and confirm your current BR, teams, records and season history. If the data does not appear, use Restore backup and import the V9 JSON file. Restoration replaces current data after confirmation. Versions 7–10 and 10.1 are accepted.
+3. Open the page and confirm your current BR, teams, records and season history. If the data does not appear, use Restore backup and import your saved JSON file. Restoration replaces current data after confirmation. Versions 7–10, 10.1, 10.2, 10.3 and 10.4 are accepted.
 
 ## What's new
 - **Overview**: season goals, quick ladder entry, two-team comparison and recent changes; choose visible sections and optionally open Overview at startup. Calculator remains the initial view by default for returning users.
@@ -15,12 +36,31 @@
 - **PWA**: manifest, local app icons and service worker. Use the full source folder on localhost (e.g. Live Server) or HTTPS. Open the Overview tab and use the install button when offered, or your browser's installation menu. On iOS Safari, use Share > Add to Home Screen where supported. After first successful online load and service-worker installation, the app shell can be served offline. Data stays in localStorage, not the service worker cache. Standalone HTML is offline-capable but is not the installable PWA. Browser support and policy vary. Installing from a different origin does not automatically migrate data; export/restore a backup.
 
 ## Exclusions and assumptions
-No battle timer or energy management. Duration is manual; planner still uses previously logged durations. No automatic Notion sync. Existing calculator fixed completion-bonus assumptions are unchanged. No external dependencies or server-side database. Preferences, inventory metadata and activity are additive; V7/V8/V9 storage keys are preserved. Confirmed inventory updates affect matching current team builds only; no retrospective inference for old logs.
+Energy management remains excluded. Duration can be manually entered or transferred from the battle timer; planner uses logged durations. No automatic Notion sync. Existing calculator fixed completion-bonus assumptions are unchanged. No external dependencies or server-side database. Preferences, inventory metadata and activity are additive; V7/V8/V9 storage keys are preserved. Confirmed inventory updates affect matching current team builds only; no retrospective inference for old logs.
 
 ## Testing
 Node syntax checks for script.js, tracker.js and sw.js. Chromium DOM tests in a simulated storage environment: roster import, inventory ownership/elite/level sync, quick log, optional BR addition, immutable historical snapshot, activity history, preferences, simulated reopen, and mobile width. Native URL navigation blocked by administrator restrictions; installability and offline service-worker caching were not end-to-end tested.
 
 ## V10.1: Matchmaking power
-Open **Matchmaking** beside Calculator. Pick a roster team (names only are loaded), or a custom what-if team. Type the damage and health shown on each card. The weighted power is calculated from descending combined stats (60%, 30%, 10%). The target is editable; 120,000 is an approximate community benchmark, not a guaranteed opening BR value. Missing values produce no estimate. Sample values are illustrative only. Saved team stats remain separate from inventory and historical logs; if names, promotions or recorded levels change, re-enter all six current values. Stats, selected team and target persist in the existing dashboard localStorage record and are included in JSON backups. Clearing stats affects only the selected calculator scenario. V10.1 backups should be restored in V10.1 or later. Cache name updated for PWA upgrades. No battle timer or energy management.
+Open **Matchmaking** beside Calculator. Pick a roster team (names only are loaded), or a custom what-if team. Type the damage and health shown on each card. The weighted power is calculated from descending combined stats (60%, 30%, 10%). The target is editable; 120,000 is an approximate community benchmark, not a guaranteed opening BR value. Missing values produce no estimate. Sample values are illustrative only. Saved team stats in V10.1 were separate from inventory and historical logs; in V10.2 confirmed matching inventory stats can be reused and explicitly saved from the calculator. if names, promotions or recorded levels change, re-enter all six current values. Stats, selected team and target persist in the existing dashboard localStorage record and are included in JSON backups. Clearing stats affects only the selected calculator scenario. V10.1 backups should be restored in V10.1 or later. Cache name updated for PWA upgrades. V10.2 adds the battle timer; energy management remains excluded.
 
 V10.1 tests: Chromium DOM interactions passed for blank/invalid stats, exact 120k example, automatic ordering, custom target, simulated storage restoration, roster import, independent saved-team inputs, backup export, stale-build handling and 390px mobile width. Native navigation remains blocked by the test environment, so actual browser persistence and PWA cache updates are not verified end to end.
+
+## V10.2: Matchmaking strategy and battle timer
+- Inventory: manually enter displayed card damage and health. Exact name, elite and level must match for reuse. Stats are cleared on editing those identity fields; enter the new values yourself. Saved team calculator entries take precedence until explicitly reloaded from inventory.
+- Matchmaking: load or save matching confirmed inventory stats; record explicit power checkpoints; compare all teams and recorded power bands. New battle records capture available current team power; older records remain unknown. No historical stats are backfilled.
+- Simulator: copy current stats and enter hypothetical future damage and health; no automatic promotion multipliers or changes to inventory. The contribution breakdown and delta to target support power balancing.
+- Team builder: searches combinations of three distinct confirmed owned characters with complete stats; up to 200 eligible characters, shows the 20 closest to the chosen target within your range. Does not account for synergy, gears, or reliability.
+- Battle timer: select a team and mode, Start, Pause/Resume, Stop, then Use in quick log or detailed log. Time is based on timestamps, including background/closed time while running; pause for breaks. Duration transfers rounded to 0.1 minute, minimum 0.1, maximum 1440. Stopped time persists until recording the transferred ladder or resetting; unsaved form drafts are not persisted. Review fights won and actual BR before saving. No timer-triggered automatic BR credit.
+- V10.2 uses the existing storage keys and a new v10.2 service-worker cache name. Backups contain inventory stats, power history, battle power and timer state.
+- Tests: Chromium DOM tests using simulated localStorage passed V10.1 regression, sample calculation, invalid inputs, team isolation, stale-build guard, simulator, inventory stat save, combinations, history, timer pause/resume/reopen/transfer, timed log power, comparison and mobile width. Native Android installation/update and offline caching remain unverified.
+
+## V10.3: interactive data visualisation
+
+- **Overview → Season goals**: cumulative logged BR versus the fixed cumulative target. Missing logged days create gaps rather than asserting no play. **Compare two teams**: grouped bars for completion / fight win rate and weighted BR/min, respecting all existing comparison filters.
+- **Analytics**: daily earned BR columns and daily weighted BR/min line, using the season, mode and team filters. Existing charts and tables remain.
+- **Matchmaking**: power vs BR/min scatter (one dot per timed ladder with known recorded power, with 110k/120k guide lines), current team power columns, checkpoint line chart with a team selector.
+- **Season insights**: recorded leaderboard BR and cutoff over time, dashed cutoff projection only when the existing forecasting criteria are met; season comparison columns.
+- Tap, hover or keyboard-focus marks to read exact values; toggle series using the legend, or expand View chart data. On narrow screens, scroll within the graph. No demo data is inserted.
+- Native SVG charts in `charts.js`, no external libraries or CDN. Upload **all ten application files** including the new `charts.js` and updated `sw.js` to the existing GitHub Pages root. The service worker pre-caches `charts.js`; the storage keys are unchanged. Export a backup first. V10.3 JSON backups use version 10.3 and restore previous supported versions.
+- Battle timer remains; no energy management. Charts are descriptive, not proof of causal effects. Older logs missing historical power remain unknown.
