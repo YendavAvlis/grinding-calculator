@@ -485,3 +485,13 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 /* V10.5 mobile navigation and management tools */
 .mobile-nav{display:none}.preset-member{display:grid;gap:7px;margin:12px 0}.preset-detail{display:block;color:var(--muted);margin-top:4px}.log-select{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;color:var(--muted);white-space:nowrap}.log-select input{width:19px;height:19px;accent-color:#65da8c}.bulk-tools{margin:16px 0}.danger-action{color:#ff9ba4!important;border-color:#773b45!important}.bulk-tools button:disabled{opacity:.4}.bulk-tools .entry-grid{margin-top:12px}#impact-output .note{margin-top:12px}#battle-form{scroll-margin-top:125px}
 @media(max-width:760px){.dash-nav{display:none}.mobile-nav{display:grid;position:sticky;top:0;z-index:20;background:#17181b;border:1px solid var(--border);border-radius:12px;padding:8px;gap:6px;box-shadow:0 6px 18px #0006}.mobile-shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}.mobile-shortcuts button{min-height:44px;background:#23262d;border:1px solid transparent;border-radius:8px;color:var(--muted);font:inherit;font-size:.78rem;font-weight:650;padding:6px;cursor:pointer}.mobile-shortcuts button[aria-current]{background:#30343d;border-color:#65da8c;color:var(--white)}.mobile-nav label{font-size:.72rem;color:var(--muted)}.mobile-nav select{width:100%;min-height:42px;background:#23262d;color:var(--text);border:1px solid var(--border);border-radius:8px;font:inherit;padding:8px}.bulk-tools .actions button{min-height:44px}.log-card .card-top{flex-wrap:wrap}.dash-view{scroll-margin-top:125px}#impact-output .entry-grid{grid-template-columns:1fr}}
+
+/* V10.5.1 — self-contained navigation icons */
+.nav-icon { display:block; flex:0 0 auto; width:20px; height:20px; pointer-events:none; }
+.dash-nav button { display:inline-flex; align-items:center; justify-content:center; gap:7px; }
+.dash-nav button .nav-icon { width:17px; height:17px; }
+.dash-nav button[aria-current] .nav-icon,.mobile-shortcuts button[aria-current] .nav-icon { color:#65da8c; }
+@media(max-width:760px) {
+  .mobile-shortcuts button { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:5px; min-height:56px; padding:7px 3px; }
+  .mobile-shortcuts .nav-icon { width:20px; height:20px; }
+}
