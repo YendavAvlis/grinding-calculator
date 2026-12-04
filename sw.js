@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='injustice-dashboard-v10-shell';
+const CACHE='injustice-dashboard-v10.1-shell';
 const ROOT=new URL('./',self.location.href).href;
 const ASSETS=['index.html','style.css','script.js','tracker.js','manifest.webmanifest','icon-192.png','icon-512.png'].map(p=>new URL(p,ROOT).href);
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));

@@ -1,9 +1,9 @@
-# Injustice grinding dashboard — V10
+# Injustice grinding dashboard — V10.1
 
-## Upgrade from V9
+## Upgrade from V10 (or V7–V9)
 1. Export a JSON backup in V9 and keep it safe.
 2. Extract this ZIP. Replace the existing application files with all files in the `grinding-calculator` folder, at the same address/origin. Keep a copy of your old source if desired.
-3. Open the page and confirm your current BR, teams, records and season history. If the data does not appear, use Restore backup and import the V9 JSON file. Restoration replaces current data after confirmation. Versions 7–10 are accepted.
+3. Open the page and confirm your current BR, teams, records and season history. If the data does not appear, use Restore backup and import the V9 JSON file. Restoration replaces current data after confirmation. Versions 7–10 and 10.1 are accepted.
 
 ## What's new
 - **Overview**: season goals, quick ladder entry, two-team comparison and recent changes; choose visible sections and optionally open Overview at startup. Calculator remains the initial view by default for returning users.
@@ -19,3 +19,8 @@ No battle timer or energy management. Duration is manual; planner still uses pre
 
 ## Testing
 Node syntax checks for script.js, tracker.js and sw.js. Chromium DOM tests in a simulated storage environment: roster import, inventory ownership/elite/level sync, quick log, optional BR addition, immutable historical snapshot, activity history, preferences, simulated reopen, and mobile width. Native URL navigation blocked by administrator restrictions; installability and offline service-worker caching were not end-to-end tested.
+
+## V10.1: Matchmaking power
+Open **Matchmaking** beside Calculator. Pick a roster team (names only are loaded), or a custom what-if team. Type the damage and health shown on each card. The weighted power is calculated from descending combined stats (60%, 30%, 10%). The target is editable; 120,000 is an approximate community benchmark, not a guaranteed opening BR value. Missing values produce no estimate. Sample values are illustrative only. Saved team stats remain separate from inventory and historical logs; if names, promotions or recorded levels change, re-enter all six current values. Stats, selected team and target persist in the existing dashboard localStorage record and are included in JSON backups. Clearing stats affects only the selected calculator scenario. V10.1 backups should be restored in V10.1 or later. Cache name updated for PWA upgrades. No battle timer or energy management.
+
+V10.1 tests: Chromium DOM interactions passed for blank/invalid stats, exact 120k example, automatic ordering, custom target, simulated storage restoration, roster import, independent saved-team inputs, backup export, stale-build handling and 390px mobile width. Native navigation remains blocked by the test environment, so actual browser persistence and PWA cache updates are not verified end to end.
