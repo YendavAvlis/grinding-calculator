@@ -100,3 +100,7 @@ At viewport widths above 900px, the grouped desktop sidebar can collapse to icon
 ## V10.6.2 — Matchmaking field styling
 
 Based on the confirmed V10.6 release (not the cancelled V10.6.1 patch). The promotion simulator, history selector and optimal team builder now use the Battle Timer field style, 8px label spacing, 16px field gaps and responsive stacking. No calculation or storage changes. Keep your existing vendor directory; replace files at the same URL. Cache: `injustice-dashboard-v10.6.2-shell`.
+
+## V10.6.3 — Matchmaking styling delivery fix
+
+Based on V10.6.2. The page includes scoped critical form styles after its stylesheet and uses versioned asset URLs. The service worker precaches version-specific assets with cache reload and preserves browser localStorage. Deploy all patch files together; retain vendor/d3.min.js. Export a JSON backup first. Reopen online after deployment; no need to clear site storage.

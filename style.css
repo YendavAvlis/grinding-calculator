@@ -686,7 +686,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   @keyframes menu-in {from {opacity:0;transform:translateY(12px);} to {opacity:1;transform:translateY(0);}}
 }
 
-/* V10.6.2 — Matchmaking form consistency, scoped to the three requested panels. */
+/* V10.6.3 — Matchmaking form consistency, scoped to the three requested panels. */
 #view-matchmaking :is(.mm-simulator-panel, .mm-builder-panel) .entry-grid > label,
 #view-matchmaking .mm-history-panel .analysis-team-filter {
   display: grid;
@@ -743,4 +743,16 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   #view-matchmaking .mm-history-panel .analysis-team-filter { max-width: none; }
   #view-matchmaking .mm-simulator-panel .actions { display: grid; grid-template-columns: minmax(0, 1fr); }
   #view-matchmaking .mm-builder-panel #builder-run { width: 100%; }
+}
+
+/* Explicit layout for dynamic simulator fields; retain existing theme. */
+#view-matchmaking .mm-simulator-panel #sim-fields { display: grid; }
+#view-matchmaking .mm-simulator-panel .entry-grid,
+#view-matchmaking .mm-builder-panel .entry-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+#view-matchmaking .mm-simulator-panel .entry-grid input,
+#view-matchmaking .mm-builder-panel .entry-grid input,
+#view-matchmaking #viz-history-team { background-color: #22242a; font-weight: 650; }
+@media (max-width: 540px) {
+ #view-matchmaking .mm-simulator-panel .entry-grid,
+ #view-matchmaking .mm-builder-panel .entry-grid { grid-template-columns: minmax(0,1fr); }
 }
