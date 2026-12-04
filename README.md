@@ -92,3 +92,7 @@ Scoped CSS refinement matching V10.5.3 Battle Timer: dark 48px selects with chev
 ## V10.5.5 — Promotion simulator spacing
 
 Added a 16px top margin to the Open promotion simulator button in Upgrade impact. No functional changes. Keep the existing vendor directory and browser data.
+
+## V10.6 — Adaptive navigation
+
+At viewport widths above 900px, the grouped desktop sidebar can collapse to icons. At 900px or below, a fixed bottom bar provides four shortcuts and a More sheet with all 17 sections. Customise the four shortcuts from the More sheet; preferences are device-local (`injustice-dashboard:navigation:v1`), separate from dashboard records and not included in JSON backups. Existing calculator and dashboard storage keys are unchanged. Keep the existing `vendor/` directory with D3.js and replace the changed application files at the same URL. Export a backup before upgrading. No new dependencies. The service worker cache is `injustice-dashboard-v10.6-shell`.
