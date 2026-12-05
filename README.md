@@ -189,3 +189,15 @@ Open **Session planner → Roster-wide optimisation** (More on mobile). Select m
 Select a rotation alternative, reserve gear families needed elsewhere, choose combat styles and confirm each member's actual unlocked gear slots (default zero). Gear allocation searches shortlisted gear combinations per member and several member orders with a width-24 beam. Balanced coverage (default) adds 8 ranking points for each of the first three and 3 for each of the next three assigned gears per team, in addition to raw gear fit; maximum-fit mode uses only raw gear points. Neither guarantees evenly filled slots. Each gear family can appear at most once per rotation; alternatives are independent. Default gear pool requires known upgrade stages. Unmatched/duplicate inventory aliases and unreviewed effects are not assumed usable. Scores are heuristic; no combat outcome or BR is predicted. Prepare a team/preset draft only after reviewing the result; nothing is auto-saved or applied by analysis. Plans are transient and must be regenerated after inventory, team, support, or log changes. Saved team/preset drafts use the existing save flows. The established storage schema and D3 vendor path are unchanged.
 
 Deploy the patch over V12.2, retaining `vendor/d3.min.js`. Run `npm run test:roster`, `npm run validate:data`, and `npm run test:resources` for offline developer checks.
+
+## V12.8 cumulative upgrade (V12.4–V12.8)
+
+- Upgrade impact → Statistical experiment laboratory: saved plans, exact build cohorts, same mode/season, prospective A/B balance suggestions, target samples, Wilson intervals, exploratory Fisher exact test and seeded bootstrap BR/hour difference. Results are observational unless gameplay is controlled.
+- Session planner → Predictive battle engine: current-build-only forecasts, mode pooling, minimum samples and timing coverage; no untested build forecast.
+- Session planner → Adaptive strategy learning: regularized two-feature completion model, time-separated validation, held-out Brier baseline comparison, advisory adjustment capped at ±10 percentage points. No automatic replacement of core weights.
+- Insights → Advanced season intelligence: 4+ cutoff checkpoints over 24 hours, median/quantile growth scenarios, high scenario plus reserve, optional hours estimate, explicit target confirmation. The default 18:00 closing time when only a date is known is a placeholder.
+- Inventory → Screenshot intelligence: local Tesseract.js 6.0.1 OCR (downloaded on demand from jsDelivr, English language data), or manually pasted text; reviewed suggestions prepare existing inventory or ladder drafts. Image and raw OCR text are not persisted. Internet required initially; offline recognition not guaranteed. Icon-only stats, unclear OCR and missing labels need manual entry. No changes until existing form is saved.
+
+All prior V12.3 features and storage keys remain. Export a backup before updating. New experiment plans are additive fields in the existing dashboard backup. Keep `vendor/d3.min.js` intact.
+
+Tests: `npm run test:advanced`, `npm run test:roster`, `npm run test:resources`, `npm run validate:data`.
