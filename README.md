@@ -225,3 +225,7 @@ Upgrade from V13.0 by replacing the patch files in the existing Pages directory.
 ## V13.6 — Performance and loading optimisation
 
 Selected read-only results are deferred while their workspace is hidden, and coalesced until visible. Form selectors, persistence, timer and calculator state remain synchronous. Search uses 120 ms debounce. Chart data tables are generated on expansion. Heavy explicit calculations provide an initial busy state; they still execute on the main thread. Performance diagnostics are available under Data & backup. No change to backup schemas.
+
+
+### V13.6.1 — More menu spacing
+Equal-width utility shortcuts, 12px gaps, 20px separation from the navigation groups, and stacked shortcuts on narrow screens or large text. No gameplay logic or storage changes.

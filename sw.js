@@ -1,5 +1,5 @@
 'use strict';
-const RELEASE='13.6';
+const RELEASE='13.6.1';
 const CACHE=`injustice-dashboard-v${RELEASE}-shell`;
 const ROOT=new URL('./',self.location.href);
 const url=p=>new URL(p,ROOT).href;
