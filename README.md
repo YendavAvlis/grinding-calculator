@@ -201,3 +201,11 @@ Deploy the patch over V12.2, retaining `vendor/d3.min.js`. Run `npm run test:ros
 All prior V12.3 features and storage keys remain. Export a backup before updating. New experiment plans are additive fields in the existing dashboard backup. Keep `vendor/d3.min.js` intact.
 
 Tests: `npm run test:advanced`, `npm run test:roster`, `npm run test:resources`, `npm run validate:data`.
+
+## V13.0 — Focused workspace navigation
+
+V13.0 keeps the 17 main navigation sections and 46 original top-level tool panels, with one selected tool visible per section by default. The sticky tool picker opens the current section's tools, with plain-language descriptions and subsection shortcuts. Find tool searches the full directory, including static subsection headings, and is also accessible from More (Ctrl/Cmd+K on desktop). Show all tools on one page restores the previous continuous layout for that section. Your last tool per section is stored in a separate device-local navigation preference; this does not alter the backup schema. Dashboard settings retains the existing Overview panel visibility preferences. Backup controls are under Data & backup in the header.
+
+Existing panel and form DOM nodes are not moved or reconstructed; draft transfers reveal their destination panel before scrolling or focusing. The default tools are the collection, season goals, original session planner, saved gear presets, upgrade impact and recorded opponent analysis where applicable. No algorithm, catalogue, battle record or energy-management change is intended.
+
+Upgrade from V12.8 by replacing the seven files in the V13.0 patch. Keep `vendor/d3.min.js`. Export a backup before upgrading and do not clear site data. The standalone HTML uses the existing SVG chart fallback. Android PWA, live OCR and the real D3.js branch have not been tested in this environment.
