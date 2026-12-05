@@ -1,3 +1,19 @@
+# Injustice Dashboard — V11.6
+
+## V11.6 — Performance-based Team Optimisation
+
+Upgrade from V11.5 by exporting a backup and uploading the six patch files to the same GitHub Pages directory: `index.html`, `tracker.js`, `performance.js`, `sw.js`, `package.json`, plus `README.md`. Keep the existing `vendor/d3.min.js` and all other application files. The full source archive intentionally omits the D3 vendor directory; keep your existing copy or run `npm install` and `npm run vendor:d3`. Do not upload node_modules or personal backups. The standalone HTML uses native SVG and is not an installable PWA.
+
+Open **Session planner → Performance-based team optimisation**. The new panel is separate from the original session planner. It reads saved logs without changing them, including incomplete attempts. Default eligibility: Active/Retest teams, current matching build snapshots, at least 5 timed attempts, 70% timing coverage, and Wilson 95% completion interval lower bound at least 50%. The user may change the thresholds, select observed completion instead, and filter by season, inclusive dates, mode and exact logged opponent faction tag. Unknown or older build snapshots are excluded from current-build recommendations. All-build scope is review-only. Snapshot matching uses the existing build key; unknown fields do not prove that a build was identical in the game.
+
+BR/hour = 60 × sum of BR from timed records / sum of minutes from timed records. Completion uses all matching records; untimed records are not used for efficiency or rotation BR/time projections. The Wilson interval measures uncertainty in recorded completion, not efficiency or predicted wins; correlated attempts and selective logging can invalidate its nominal coverage. Best mode per team is the highest qualifying observed BR/hour. The multiple-choice knapsack selects at most one ladder per team, maximising projected BR within the time budget using rounded-up mean durations and timed mean BR. Daily pace uses current calculator target, current BR and remaining days. Repeated rotations are illustrations, not a schedule or guarantee: no energy, availability, gear switching or other downtime is modeled. The historical detail includes all recorded builds for the selected team/mode, with daily weighted BR/hour through the existing D3/SVG chart helper; comparisons do not establish causal upgrade benefits. The faction tag applies to the whole logged ladder, not necessarily every fight. No new storage fields are required; existing filters are session-only. Existing backup format remains compatible.
+
+Tests: Node numerical checks and Chromium with synthetic logs and simulated localStorage at 1440, 390 and 320px; checked ranking, missing timings, low samples, confidence threshold, build filtering, opponent/date filters, historical detail, plan budget, log edit recomputation, and retained log count. The real D3 branch and installed Android PWA cache update were not tested. The engine does not learn counter-strategy weights or predict combat results; previous synergy and counter engines are unchanged.
+
+---
+
+Historical release notes below (earlier implementation and packaging descriptions may no longer apply).
+
 # Injustice grinding dashboard — V10.4
 
 ## V10.4: linked analytics and optional local D3 v7
