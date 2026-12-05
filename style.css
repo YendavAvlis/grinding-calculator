@@ -767,3 +767,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 /* V11.3 additions only; existing layout remains unchanged. */
 #gear-catalogue h3{margin-top:24px}#gear-catalogue .tracker-kpis{margin:16px 0}#gear-catalogue .team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#gear-catalogue .analysis-card{min-width:0;overflow-wrap:anywhere}#gear-catalogue .action{white-space:normal}#gi-inventory-wrap:not([hidden]){display:flex;flex-direction:column;gap:8px;min-width:0}#gi-inventory{width:100%;min-height:48px;border:1px solid var(--border);border-radius:10px;background:#22242a;color:var(--text);font:inherit;padding:12px 14px;min-width:0}#gi-inventory:focus-visible{outline:2px solid #65da8c;outline-offset:2px}@media(max-width:640px){#gear-catalogue .team-grid{grid-template-columns:1fr}}
+/* V11.4: reserve gear controls inherit existing field styling without stretching checkboxes. */
+#loadout-panel #lo-exclude .check-label{display:flex;flex-direction:row;align-items:center;gap:8px;overflow-wrap:anywhere}
+#loadout-panel #lo-exclude input[type=checkbox]{width:18px;min-width:18px;height:18px;min-height:18px;padding:0;accent-color:#65da8c}
+#loadout-panel .log-card{overflow-wrap:anywhere;min-width:0}
+#loadout-panel details summary{cursor:pointer}
