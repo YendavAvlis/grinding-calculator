@@ -221,3 +221,7 @@ Upgrade from V13.0 by replacing the patch files in the existing Pages directory.
 - New display preferences are device-local under `injustice-dashboard:ux-plus:v1`; they are not included in the existing JSON data backup. All previous storage and game data schemas are unchanged. Forecasts use the existing cutoff model and configured closing time, which should be verified. Existing intelligence engines and data are unchanged.
 - Validation: `npm run validate:data`, `npm run test:resources`, `npm run test:roster`, `npm run test:advanced`.
 - Browser interaction tests used Chromium and simulated localStorage at 320, 390 and 1440px. Native Android, live OCR, D3 and full assistive-technology auditing were not verified.
+
+## V13.6 — Performance and loading optimisation
+
+Selected read-only results are deferred while their workspace is hidden, and coalesced until visible. Form selectors, persistence, timer and calculator state remain synchronous. Search uses 120 ms debounce. Chart data tables are generated on expansion. Heavy explicit calculations provide an initial busy state; they still execute on the main thread. Performance diagnostics are available under Data & backup. No change to backup schemas.
