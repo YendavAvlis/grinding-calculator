@@ -1,12 +1,12 @@
 'use strict';
-const RELEASE='11.1';
+const RELEASE='11.2';
 const CACHE=`injustice-dashboard-v${RELEASE}-shell`;
 const ROOT=new URL('./',self.location.href);
 const url=p=>new URL(p,ROOT).href;
 const INDEX=url('index.html');
-const CORE=['style.css','script.js','tracker.js','charts.js','analytics.js','characters.js','synergy.js'].map(p=>url(`${p}?v=${RELEASE}`));
+const CORE=['style.css','script.js','tracker.js','charts.js','analytics.js','characters.js','synergy.js','supports.js'].map(p=>url(`${p}?v=${RELEASE}`));
 const D3=url(`vendor/d3.min.js?v=${RELEASE}`);
-const ASSETS=[INDEX,...CORE,...['manifest.webmanifest','icon-192.png','icon-512.png','characters.json','synergy.json'].map(url)];
+const ASSETS=[INDEX,...CORE,...['manifest.webmanifest','icon-192.png','icon-512.png','characters.json','synergy.json','supports.json'].map(url)];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(ASSETS.map(p=>new Request(p,{cache:'reload'})));
