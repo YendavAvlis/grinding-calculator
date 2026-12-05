@@ -762,5 +762,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 /* V11.1 — scoped compatibility output, existing component palette. */
 #synergy-panel{margin:16px 0;min-width:0}#synergy-result,#builder-results,#ci-passive{overflow-wrap:anywhere}#synergy-result details,#builder-results details{margin:12px 0}#synergy-result ul,#builder-results ul{padding-left:22px;line-height:1.65}#ci-passive{margin-top:16px}#builder-results .log-card{margin-top:12px}#builder-results details summary,#synergy-result details summary{cursor:pointer}#builder-anchor{max-width:100%}
 
-/* V11.2: support management uses existing form and card components. */
+/* V11.3: support management uses existing form and card components. */
 #support-panel .support-grid>label{padding:12px;border:1px solid var(--border);border-radius:10px;background:var(--panel-2);overflow-wrap:anywhere}#support-panel .support-grid .helper{margin:0}#support-panel h3{margin-top:24px}#support-panel select{max-width:100%}.ci-panel select:disabled,.ci-panel input:disabled{opacity:.65}#support-variants{overflow-wrap:anywhere}
+
+/* V11.3 additions only; existing layout remains unchanged. */
+#gear-catalogue h3{margin-top:24px}#gear-catalogue .tracker-kpis{margin:16px 0}#gear-catalogue .team-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#gear-catalogue .analysis-card{min-width:0;overflow-wrap:anywhere}#gear-catalogue .action{white-space:normal}#gi-inventory-wrap:not([hidden]){display:flex;flex-direction:column;gap:8px;min-width:0}#gi-inventory{width:100%;min-height:48px;border:1px solid var(--border);border-radius:10px;background:#22242a;color:var(--text);font:inherit;padding:12px 14px;min-width:0}#gi-inventory:focus-visible{outline:2px solid #65da8c;outline-offset:2px}@media(max-width:640px){#gear-catalogue .team-grid{grid-template-columns:1fr}}

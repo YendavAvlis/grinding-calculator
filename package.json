@@ -1,6 +1,6 @@
 {
   "name": "injustice-dashboard",
-  "version": "11.2.0",
+  "version": "11.3.0",
   "private": true,
   "scripts": {
     "vendor:d3": "node vendor-d3.cjs"

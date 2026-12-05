@@ -1,0 +1,6535 @@
+{
+  "version": "11.3",
+  "source": "https://injustice-mobile.fandom.com/wiki/Gear",
+  "sets": {
+    "Fourth World": {
+      "two": "Resurrection on knockout; up to 31% health restored.",
+      "three": "SP1 regeneration, up to 50% health over 30 seconds."
+    },
+    "LexCorp": {
+      "two": "Power drain reverses into power gain (39–69%).",
+      "three": "Continuous radiation damage (1.5 base damage per second)."
+    },
+    "League of Assassins": {
+      "two": "Steal 5–35% power when a trapped enemy tags out within 12 seconds of your tag-in.",
+      "three": "Extra damage equal to 55% of the wearer’s damage stat on qualifying enemy tag-out."
+    }
+  },
+  "gears": [
+    {
+      "id": "martial-arts",
+      "base": "Combat Training",
+      "name": "Martial Arts",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic damage",
+          "minimum": 15,
+          "maximum": 35,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Basic"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Martial_Arts",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "shield-generator",
+      "base": "Forcefield Device",
+      "name": "Shield Generator",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Health increase",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Shield_Generator",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "trauma-kit",
+      "base": "Med Kit",
+      "name": "Trauma Kit",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Health increase",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Trauma_Kit",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "infernal-symbol",
+      "base": "Power Symbol",
+      "name": "Infernal Symbol",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 3,
+          "maximum": 13,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 stun chance",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP1"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Infernal_Symbol",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "healing-amulet",
+      "base": "Protection Amulet",
+      "name": "Healing Amulet",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Health increase",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 self-heal",
+          "minimum": 3,
+          "maximum": 8,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Healing_Amulet",
+      "evolutionCredits": 15000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            1,
+            1,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            0,
+            11,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            0,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            0,
+            17,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            0,
+            20,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alien-weaponry",
+      "base": "Prototype Weaponry",
+      "name": "Alien Weaponry",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 3,
+          "maximum": 13,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Alien_Weaponry",
+      "evolutionCredits": 15000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            3,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            3,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            3,
+            1,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            2,
+            0,
+            2,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            3,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            4,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            5,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            7,
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            8,
+            0,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            10,
+            0,
+            10,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-gloves",
+      "base": "Shock Gloves",
+      "name": "Power Gloves",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic damage",
+          "minimum": 15,
+          "maximum": 35,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Power_Gloves",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "demonic-mask",
+      "base": "Sorcerer's Mask",
+      "name": "Demonic Mask",
+      "stars": 1,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 2,
+          "maximum": 12,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 stun chance",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Demonic_Mask",
+      "evolutionCredits": 15000
+    },
+    {
+      "id": "black-lantern-ring",
+      "base": "Black Ring",
+      "name": "Black Lantern Ring",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 lifedrain chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Black_Lantern_Ring",
+      "evolutionCredits": 20000
+    },
+    {
+      "id": "blue-lantern-ring",
+      "base": "Blue Ring",
+      "name": "Blue Lantern Ring",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 10,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Blue_Lantern_Ring",
+      "evolutionCredits": 20000
+    },
+    {
+      "id": "cryo-rifle",
+      "base": "Cryo Pistol",
+      "name": "Cryo Rifle",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 stun chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Cryo_Rifle",
+      "evolutionCredits": 20000
+    },
+    {
+      "id": "demon-blade",
+      "base": "Dark Sword",
+      "name": "Demon Blade",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 10,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Demon_Blade",
+      "evolutionCredits": 20000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            3,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            3,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            4,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            5,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            6,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            6,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            7,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            8,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            9,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            9,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            8,
+            2,
+            2,
+            1
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            3,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            4,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            6,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            7,
+            2,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            10,
+            3,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            13,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            16,
+            5,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            21,
+            7,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            25,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            30,
+            10,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy-lance",
+      "base": "Battle Staff",
+      "name": "Energy Lance",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic damage",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Basic"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Energy_Lance",
+      "evolutionCredits": 20000
+    },
+    {
+      "id": "lazarus-formula",
+      "base": "Strange Elixir",
+      "name": "Lazarus Formula",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Health increase",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 self-heal",
+          "minimum": 5,
+          "maximum": 10,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Lazarus_Formula",
+      "evolutionCredits": 20000,
+      "aliases": [
+        "Strange Elixer"
+      ]
+    },
+    {
+      "id": "mark-of-lady-shiva",
+      "base": "Mark of the Tiger",
+      "name": "Mark of Lady Shiva",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic damage",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 30,
+          "maximum": 40,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Mark_of_Lady_Shiva",
+      "evolutionCredits": 20000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            1,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            1,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            1,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            1,
+            0,
+            5,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            2,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            2,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            2,
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            2,
+            0,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            3,
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            3,
+            0,
+            9,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            2,
+            2,
+            8,
+            1
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            1,
+            0,
+            3,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            1,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            2,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            2,
+            0,
+            7,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            3,
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            4,
+            0,
+            13,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            5,
+            0,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            7,
+            0,
+            21,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            8,
+            0,
+            25,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            10,
+            0,
+            30,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nullification-rifle",
+      "base": "Disruptor Gun",
+      "name": "Nullification Rifle",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 power drain chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Nullification_Rifle",
+      "evolutionCredits": 20000,
+      "aliases": [
+        "Nullification Gun"
+      ]
+    },
+    {
+      "id": "weaponized-kryptonite",
+      "base": "Kryptonite Shard",
+      "name": "Weaponized Kryptonite",
+      "stars": 2,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 special disable chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Weaponized_Kryptonite",
+      "evolutionCredits": 20000
+    },
+    {
+      "id": "amazonian-sword-shield",
+      "base": "Sword & Shield",
+      "name": "Amazonian Sword & Shield",
+      "stars": 3,
+      "signature": "Wonder Woman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Amazonian_Sword_&_Shield",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "arcane-wand",
+      "base": "Magic Wand",
+      "name": "Arcane Wand",
+      "stars": 3,
+      "signature": "Zatanna",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Arcane_Wand",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "blade-of-the-war-god",
+      "base": "Bloody Sword",
+      "name": "Blade of the War God",
+      "stars": 3,
+      "signature": "Ares",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Blade_of_the_War_God",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "charged-disc",
+      "base": "Disc",
+      "name": "Charged Disc",
+      "stars": 3,
+      "signature": "Static",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Charged_Disc",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "clark-kent-s-glasses",
+      "base": "Glasses",
+      "name": "Clark Kent's Glasses",
+      "stars": 3,
+      "signature": "Superman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Clark_Kent's_Glasses",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "comically-long-pistol",
+      "base": "Pistol",
+      "name": "Comically Long Pistol",
+      "stars": 3,
+      "signature": "The Joker",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Comically_Long_Pistol",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "custom-rifle",
+      "base": "Custom Pistols",
+      "name": "Custom Rifle",
+      "stars": 3,
+      "signature": "The Arkham Knight",
+      "effects": [
+        {
+          "label": "Basic damage",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic unblockable chance",
+          "minimum": 1,
+          "maximum": 11,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Custom_Rifle",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            0,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            0,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            0,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            0,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            0,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            0,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            15,
+            5,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            0,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            0,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            0,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            0,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            0,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            0,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            0,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            0,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            0,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            0,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "customized-military-bow",
+      "base": "Longbow",
+      "name": "Customized Military Bow",
+      "stars": 3,
+      "signature": "Green Arrow",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Customized_Military_Bow",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "cybernetic-exoskeleton",
+      "base": "Cybernetic Implants",
+      "name": "Cybernetic Exoskeleton",
+      "stars": 3,
+      "signature": "Cyborg",
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Cybernetic_Exoskeleton",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "czarnian-hook-chain",
+      "base": "Hook",
+      "name": "Czarnian Hook & Chain",
+      "stars": 3,
+      "signature": "Lobo",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Czarnian_Hook_&_Chain",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "deadshot-s-ballistic-mask",
+      "base": "Balaclava",
+      "name": "Deadshot's Ballistic Mask",
+      "stars": 3,
+      "signature": "Deadshot",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deadshot's_Ballistic_Mask",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "demonic-cloak",
+      "base": "Azarathian Cloak",
+      "name": "Demonic Cloak",
+      "stars": 3,
+      "signature": "Raven",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Demonic_Cloak",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "diamond-tipped-claws",
+      "base": "Steel Claws",
+      "name": "Diamond Tipped Claws",
+      "stars": 3,
+      "signature": "Catwoman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Diamond_Tipped_Claws",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "dual-357-revolvers",
+      "base": ".357 Revolver",
+      "name": "Dual .357 Revolvers",
+      "stars": 3,
+      "signature": "Harley Quinn",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Dual_.357_Revolvers",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "hyperspeed-plated-suit",
+      "base": "Hyperspeed Suit",
+      "name": "Hyperspeed Plated Suit",
+      "stars": 3,
+      "signature": "The Flash",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Hyperspeed_Plated_Suit",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "kahndaq-royal-garb",
+      "base": "Kahndaq Garb",
+      "name": "Kahndaq Royal Garb",
+      "stars": 3,
+      "signature": "Black Adam",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Kahndaq_Royal_Garb",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "knife-collection",
+      "base": "Butcher's Knife",
+      "name": "Knife Collection",
+      "stars": 3,
+      "signature": "Solomon Grundy",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Knife_Collection",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "kryptonian-battle-suit",
+      "base": "Kryptonian Suit",
+      "name": "Kryptonian Battle Suit",
+      "stars": 3,
+      "signature": "Superman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Kryptonian_Battle_Suit",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "kryptonian-rifle",
+      "base": "Kryptonian Pistol",
+      "name": "Kryptonian Rifle",
+      "stars": 3,
+      "signature": "Zod",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Kryptonian_Rifle",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "lexcorp-mechsuit",
+      "base": "Lexcorp Exosuit",
+      "name": "Lexcorp Mechsuit",
+      "stars": 3,
+      "signature": "Lex Luthor",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Lexcorp_Mechsuit",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "lightning-cloak",
+      "base": "White Cloak",
+      "name": "Lightning Cloak",
+      "stars": 3,
+      "signature": "Shazam",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Lightning_Cloak",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "martian-hunter-garb",
+      "base": "Martian Garb",
+      "name": "Martian Hunter Garb",
+      "stars": 3,
+      "signature": "Martian Manhunter",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Martian_Hunter_Garb",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "massive-sharpened-teeth",
+      "base": "Sharpened Teeth",
+      "name": "Massive Sharpened Teeth",
+      "stars": 3,
+      "signature": "Killer Croc",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Massive_Sharpened_Teeth",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "mutated-bone-spikes",
+      "base": "Bone Spikes",
+      "name": "Mutated Bone Spikes",
+      "stars": 3,
+      "signature": "Doomsday",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Mutated_Bone_Spikes",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "nanocarbon-mask",
+      "base": "Carbonfiber Mask",
+      "name": "Nanocarbon Mask",
+      "stars": 3,
+      "signature": "Batgirl",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Nanocarbon_Mask",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "netherrealm-kama",
+      "base": "Kama",
+      "name": "Netherrealm Kama",
+      "stars": 3,
+      "signature": "Scorpion",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Netherrealm_Kama",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "nth-metal-morningstar",
+      "base": "Battle Mace",
+      "name": "Nth Metal Morningstar",
+      "stars": 3,
+      "signature": "Hawkgirl",
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Nth_Metal_Morningstar",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            15,
+            15,
+            5,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            0,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "omega-battleplate",
+      "base": "Chestplate",
+      "name": "Omega Battleplate",
+      "stars": 3,
+      "signature": "Darkseid",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Omega_Battleplate",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "powered-eskrima-sticks",
+      "base": "Eskrima Sticks",
+      "name": "Powered Eskrima Sticks",
+      "stars": 3,
+      "signature": "Nightwing",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Powered_Eskrima_Sticks",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "promethium-longsword",
+      "base": "Alloy Sword",
+      "name": "Promethium Longsword",
+      "stars": 3,
+      "signature": "Deathstroke",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Promethium_Longsword",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "silicon-carbide-batsuit",
+      "base": "Bulletproof Batsuit",
+      "name": "Silicon Carbide Batsuit",
+      "stars": 3,
+      "signature": "Batman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Silicon_Carbide_Batsuit",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "supercharged-green-power-ring",
+      "base": "Green Power Ring",
+      "name": "Supercharged Green Power Ring",
+      "stars": 3,
+      "signature": "Green Lantern",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Supercharged_Green_Power_Ring",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "supercharged-yellow-power-ring",
+      "base": "Yellow Power Ring",
+      "name": "Supercharged Yellow Power Ring",
+      "stars": 3,
+      "signature": "Sinestro",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Supercharged_Yellow_Power_Ring",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "thermafrost-necklace",
+      "base": "Icebound Necklace",
+      "name": "Thermafrost Necklace",
+      "stars": 3,
+      "signature": "Killer Frost",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Thermafrost_Necklace",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "trident-of-poseidon",
+      "base": "Atlantean Polearm",
+      "name": "Trident of Poseidon",
+      "stars": 3,
+      "signature": "Aquaman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Trident_of_Poseidon",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "venom-injection-system",
+      "base": "Venom Harness",
+      "name": "Venom Injection System",
+      "stars": 3,
+      "signature": "Bane",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Venom_Injection_System",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "wonder-woman-s-lasso-of-truth",
+      "base": "Wonder Woman's Lariat",
+      "name": "Wonder Woman's Lasso of Truth",
+      "stars": 3,
+      "signature": "Wonder Woman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Wonder_Woman's_Lasso_of_Truth",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "batman-s-cowl",
+      "base": "Batman's Hooded Cloak",
+      "name": "Batman's Cowl",
+      "stars": 3,
+      "signature": "Batman",
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman's_Cowl",
+      "evolutionCredits": 30000
+    },
+    {
+      "id": "astro-harness",
+      "base": "Astro Force",
+      "name": "Astro-Harness",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Electric DOT (% SP damage, 5s)",
+          "minimum": 5,
+          "maximum": 10,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Lethal-hit shield chance",
+          "minimum": 50,
+          "maximum": 75,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Shield (% max health)",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Invulnerability at HP thresholds",
+          "minimum": 3,
+          "maximum": 5,
+          "evolved": true,
+          "unit": "s"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "DOT"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Astro-Harness",
+      "evolutionCredits": 60000,
+      "aliases": [
+        "Astro Harness"
+      ]
+    },
+    {
+      "id": "batman-ninja-helmet",
+      "base": "Sengoku Helmet",
+      "name": "Batman Ninja Helmet",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Batman_Ninja_Helmet",
+      "evolutionCredits": null
+    },
+    {
+      "id": "brandished-ninjato",
+      "base": "Nightwing's Ninjato",
+      "name": "Brandished Ninjato",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Brandished_Ninjato",
+      "evolutionCredits": null
+    },
+    {
+      "id": "claw-of-horus",
+      "base": "War Gauntlet",
+      "name": "Claw of Horus",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Tag-in damage (% current enemy HP)",
+          "minimum": 2,
+          "maximum": 10,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Damage boost per enemy tag-in (max 3 stacks)",
+          "minimum": 5,
+          "maximum": 10,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 gear disable chance",
+          "minimum": 50,
+          "maximum": 75,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Claw_of_Horus",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloak-of-destiny",
+      "base": "Cloak",
+      "name": "Cloak of Destiny",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Crit damage boost",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Damage boost against stunned enemies",
+          "minimum": 100,
+          "maximum": 200,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Tag-in stun chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Cloak_of_Destiny",
+      "summary": "Bonus damage against stunned targets; useful on stun-focused builds.",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gauntlets-of-azrael",
+      "base": "Gloves of Azrael",
+      "name": "Gauntlets of Azrael",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender lifedrain chance",
+          "minimum": 55,
+          "maximum": 95,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Teammate heal chance on lifedrain",
+          "minimum": 45,
+          "maximum": 95,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Gauntlets_of_Azrael",
+      "evolutionCredits": 60000
+    },
+    {
+      "id": "gingold-soda",
+      "base": "Gingo Fruit",
+      "name": "Gingold Soda",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic damage reduction",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Crit damage reduction",
+          "minimum": 15,
+          "maximum": 35,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic attack immunity chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Gingold_Soda",
+      "evolutionCredits": 60000
+    },
+    {
+      "id": "heart-of-darkness",
+      "base": "Black Diamond",
+      "name": "Heart of Darkness",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special DOT (% max enemy health over 5s)",
+          "minimum": 2,
+          "maximum": 6,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "DOT power drain (% max power)",
+          "minimum": 12,
+          "maximum": 12,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Power generation",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Damage on enemy tag-out (% wearer damage)",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "DOT",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Heart_of_Darkness",
+      "summary": "SP2 boost and damage over time.",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mother-box",
+      "base": "Alien Artifact",
+      "name": "Mother Box",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Mother_Box",
+      "evolutionCredits": null
+    },
+    {
+      "id": "militarized-batmobile",
+      "base": "The Batmobile",
+      "name": "Militarized Batmobile",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Militarized_Batmobile",
+      "evolutionCredits": null
+    },
+    {
+      "id": "nekron-s-scythe",
+      "base": "Black Power Battery",
+      "name": "Nekron's Scythe",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Nekron's_Scythe",
+      "evolutionCredits": null
+    },
+    {
+      "id": "overpowered-5-u-93-r",
+      "base": "5-U-93-R Pill",
+      "name": "Overpowered 5-U-93-R",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [
+        "Basic",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Overpowered_5-U-93-R",
+      "summary": "Basic attack and combo-ender utility.",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quake-engine",
+      "base": "Time Capsule",
+      "name": "Quake Engine",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 power steal chance",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special/DOT boost vs enemy below one power bar",
+          "minimum": 25,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "DOT retrigger chance",
+          "minimum": 50,
+          "maximum": 100,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "DOT",
+        "SP2",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Quake_Engine",
+      "summary": "Joker-specific enemy tag cooldown increase: 3–8 seconds. Conditional effects; check source.",
+      "evolutionCredits": null
+    },
+    {
+      "id": "ra-s-al-ghul-s-scimitar",
+      "base": "Ra's al Ghul's Dagger",
+      "name": "Ra's al Ghul's Scimitar",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender power drain",
+          "minimum": 1,
+          "maximum": 11,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Starting power",
+          "minimum": 1,
+          "maximum": 1,
+          "evolved": true,
+          "unit": " bar"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Ra's_al_Ghul's_Scimitar",
+      "evolutionCredits": 60000
+    },
+    {
+      "id": "riddler-s-staff",
+      "base": "Riddler's Cane",
+      "name": "Riddler's Staff",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 25,
+          "maximum": 35,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 blink chance",
+          "minimum": 11,
+          "maximum": 21,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Riddler's_Staff",
+      "evolutionCredits": 60000,
+      "summary": "Listed team XP bonus 1–15%; reported bugged in game version 3.4. XP calculation not modeled.",
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scarecrow-s-ventilator-mask",
+      "base": "Scarecrow's Mask",
+      "name": "Scarecrow's Ventilator Mask",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Scarecrow's_Ventilator_Mask",
+      "evolutionCredits": null
+    },
+    {
+      "id": "soultaker-sword",
+      "base": "Ancient Katana",
+      "name": "Soultaker Sword",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Soultaker_Sword",
+      "evolutionCredits": null
+    },
+    {
+      "id": "tantu-totem",
+      "base": "Totem",
+      "name": "Tantu Totem",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Special crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Tag-in power (of max)",
+          "minimum": 15,
+          "maximum": 35,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Power refund on special KO",
+          "minimum": 50,
+          "maximum": 100,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Power refund on zero-damage special",
+          "minimum": 50,
+          "maximum": 100,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "SP2",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Tantu_Totem",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-ibistick",
+      "base": "Mysterious Artifact",
+      "name": "The Ibistick",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 damage boost",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Power generation",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special DOT (% enemy max HP over 5s)",
+          "minimum": 5,
+          "maximum": 10,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "SP2",
+        "DOT",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Ibistick",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-master-s-death-cart",
+      "base": "The Master's Arms",
+      "name": "The Master's Death Cart",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [
+        "Utility",
+        "SP1",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Master's_Death_Cart",
+      "summary": "Tag-in barrage and power gain; may apply effects from other gear during specials.",
+      "evolutionCredits": 60000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "aliases": [
+        "Master Cart",
+        "Master’s Death Cart",
+        "Master's Death Cart"
+      ]
+    },
+    {
+      "id": "fourth-world-godly-chest-plate",
+      "base": "Fourth World Chest Plate",
+      "name": "Fourth World Godly Chest Plate",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Blocked special reflection chance",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic attack immunity chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Chest_Plate",
+      "set": "Fourth World",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-world-godly-helmet",
+      "base": "Fourth World Helmet",
+      "name": "Fourth World Godly Helmet",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Extra block reduction",
+          "minimum": 5,
+          "maximum": 25,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Tag-in stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Helmet",
+      "set": "Fourth World",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fourth-world-godly-mace",
+      "base": "Fourth World Mace",
+      "name": "Fourth World Godly Mace",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "SP2 splash damage",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 damage boost",
+          "minimum": 5,
+          "maximum": 25,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 power drain chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Mace",
+      "set": "Fourth World",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "league-of-assassins-adept-blade",
+      "base": "League of Assassins Initiate Blade",
+      "name": "League of Assassins Adept Blade",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic damage",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender lifedrain chance",
+          "minimum": 1,
+          "maximum": 21,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special DOT (% enemy max HP over 10s)",
+          "minimum": 5,
+          "maximum": 10,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "DOT",
+        "Defensive"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Blade",
+      "set": "League of Assassins",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "aliases": [
+        "LoA Initiate Blade",
+        "LoA Adept Blade"
+      ]
+    },
+    {
+      "id": "league-of-assassins-adept-hood",
+      "base": "League of Assassins Hood",
+      "name": "League of Assassins Adept Hood",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic crit chance",
+          "minimum": 10,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Crit damage boost",
+          "minimum": 10,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 30,
+          "maximum": 40,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Hood",
+      "set": "League of Assassins",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "league-of-assassins-adept-knives",
+      "base": "League of Assassins Throwing Knives",
+      "name": "League of Assassins Adept Knives",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 damage boost",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 splash damage",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Knives",
+      "set": "League of Assassins",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "aliases": [
+        "LoA Knives",
+        "LoA Adept Knives"
+      ]
+    },
+    {
+      "id": "lexcorp-chest-armor-v2",
+      "base": "LexCorp Chest Armor V1",
+      "name": "LexCorp Chest Armor V2",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Basic crit chance",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Blocked special reflection chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 lifedrain chance",
+          "minimum": 49,
+          "maximum": 99,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Defensive",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/LexCorp_Chest_Armor_V2",
+      "set": "LexCorp",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "aliases": [
+        "LexCorp Chest Armour V1",
+        "LexCorp Chest Armour V2"
+      ]
+    },
+    {
+      "id": "lexcorp-gauntlets-v2",
+      "base": "LexCorp Gauntlets V1",
+      "name": "LexCorp Gauntlets V2",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Tag-in stun chance",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 chance to regen 20% health",
+          "minimum": 50,
+          "maximum": 60,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Defensive",
+        "Utility"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/LexCorp_Gauntlets_V2",
+      "set": "LexCorp",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lexcorp-helmet-v2",
+      "base": "LexCorp Helmet V1",
+      "name": "LexCorp Helmet V2",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Crit damage boost",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special DOT",
+          "minimum": 1,
+          "maximum": 6,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "DOT"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/LexCorp_Helmet_V2",
+      "set": "LexCorp",
+      "evolutionCredits": 30000,
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            0,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            0,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            0,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            0,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            5,
+            15,
+            15,
+            3
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            0,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            0,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            0,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            0,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            0,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            0,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            0,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            0,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            0,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            0,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "aliases": [
+        "LexCorp Helmet Armor V2",
+        "LexCorp Helmet Armour V2"
+      ]
+    },
+    {
+      "id": "diablo-companion-card-evolved",
+      "base": "Diablo Companion Card",
+      "name": "Diablo Companion Card EVOLVED",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Diablo_Companion_Card_EVOLVED",
+      "evolutionCredits": null,
+      "aliases": [
+        "Diablo"
+      ]
+    },
+    {
+      "id": "enchantress-companion-card-evolved",
+      "base": "Enchantress Companion Card",
+      "name": "Enchantress Companion Card EVOLVED",
+      "stars": 4,
+      "signature": null,
+      "effects": [
+        {
+          "label": "Each skull damage (% successful special damage)",
+          "minimum": 1,
+          "maximum": 10,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Skull lifedrain",
+          "minimum": 2,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP1",
+        "SP2"
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Enchantress_Companion_Card_EVOLVED",
+      "evolutionCredits": 60000,
+      "aliases": [
+        "Enchantress"
+      ],
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "killer-croc-companion-card-evolved",
+      "base": "Killer Croc Companion Card",
+      "name": "Killer Croc Companion Card EVOLVED",
+      "stars": 4,
+      "signature": null,
+      "effects": [],
+      "tags": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Killer_Croc_Companion_Card_EVOLVED",
+      "evolutionCredits": null
+    }
+  ]
+}
