@@ -1,5 +1,5 @@
 {
-  "version": "11.3",
+  "version": "12.0",
   "source": "https://injustice-mobile.fandom.com/wiki/Gear",
   "sets": {
     "Fourth World": {
@@ -349,7 +349,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        1,
+        1,
+        138,
+        0
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Healing_Amulet"
     },
     {
       "id": "alien-weaponry",
@@ -568,7 +575,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        64,
+        1,
+        64,
+        0
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Alien_Weaponry"
     },
     {
       "id": "power-gloves",
@@ -931,7 +945,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        203,
+        63,
+        2,
+        1
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Demon_Blade"
     },
     {
       "id": "energy-lance",
@@ -1211,7 +1232,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        63,
+        2,
+        203,
+        1
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Mark_of_Lady_Shiva"
     },
     {
       "id": "nullification-rifle",
@@ -1280,10 +1308,38 @@
       "name": "Amazonian Sword & Shield",
       "stars": 3,
       "signature": "Wonder Woman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Amazonian_Sword_&_Shield",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 reflection chance 15–25% while blocking",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        327,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "arcane-wand",
@@ -1291,10 +1347,38 @@
       "name": "Arcane Wand",
       "stars": 3,
       "signature": "Zatanna",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Arcane_Wand",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 splash damage 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "blade-of-the-war-god",
@@ -1302,10 +1386,37 @@
       "name": "Blade of the War God",
       "stars": 3,
       "signature": "Ares",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 35,
+          "maximum": 45,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Blade_of_the_War_God",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 splash damage up to 20%; minimum unknown",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        5,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "charged-disc",
@@ -1313,10 +1424,37 @@
       "name": "Charged Disc",
       "stars": 3,
       "signature": "Static",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Special reflection chance while blocking",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Charged_Disc",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 splash damage up to 15%; minimum unknown",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "clark-kent-s-glasses",
@@ -1324,10 +1462,38 @@
       "name": "Clark Kent's Glasses",
       "stars": 3,
       "signature": "Superman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 5,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Clark_Kent's_Glasses",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 special disable chance 80–100%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        134,
+        140,
+        64,
+        1
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "comically-long-pistol",
@@ -1335,10 +1501,38 @@
       "name": "Comically Long Pistol",
       "stars": 3,
       "signature": "The Joker",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Comically_Long_Pistol",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 power drain chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "custom-rifle",
@@ -1557,7 +1751,16 @@
             0
           ]
         }
-      ]
+      ],
+      "signatureEffect": "Critical damage boost 35–55%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "customized-military-bow",
@@ -1565,10 +1768,38 @@
       "name": "Customized Military Bow",
       "stars": 3,
       "signature": "Green Arrow",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Customized_Military_Bow",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 splash damage 10–20%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "cybernetic-exoskeleton",
@@ -1597,7 +1828,16 @@
         "SP2"
       ],
       "source": "https://injustice-mobile.fandom.com/wiki/Cybernetic_Exoskeleton",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "signatureEffect": "SP1 power drain chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        327,
+        550,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "czarnian-hook-chain",
@@ -1605,10 +1845,37 @@
       "name": "Czarnian Hook & Chain",
       "stars": 3,
       "signature": "Lobo",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Czarnian_Hook_&_Chain",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 splash damage 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        5,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "deadshot-s-ballistic-mask",
@@ -1616,10 +1883,38 @@
       "name": "Deadshot's Ballistic Mask",
       "stars": 3,
       "signature": "Deadshot",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Deadshot's_Ballistic_Mask",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 power drain chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "demonic-cloak",
@@ -1627,10 +1922,38 @@
       "name": "Demonic Cloak",
       "stars": 3,
       "signature": "Raven",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP2"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Demonic_Cloak",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 life drain chance 20–30%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        550,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "diamond-tipped-claws",
@@ -1638,10 +1961,38 @@
       "name": "Diamond Tipped Claws",
       "stars": 3,
       "signature": "Catwoman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 35,
+          "maximum": 45,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Basic"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Diamond_Tipped_Claws",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Critical damage boost 30–50%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "dual-357-revolvers",
@@ -1649,10 +2000,37 @@
       "name": "Dual .357 Revolvers",
       "stars": 3,
       "signature": "Harley Quinn",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Dual_.357_Revolvers",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 team healing 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        327,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "hyperspeed-plated-suit",
@@ -1660,10 +2038,38 @@
       "name": "Hyperspeed Plated Suit",
       "stars": 3,
       "signature": "The Flash",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Hyperspeed_Plated_Suit",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Basic unblockable chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        327,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "kahndaq-royal-garb",
@@ -1671,10 +2077,38 @@
       "name": "Kahndaq Royal Garb",
       "stars": 3,
       "signature": "Black Adam",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Kahndaq_Royal_Garb",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 life drain chance 20–30%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        550,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "knife-collection",
@@ -1682,10 +2116,38 @@
       "name": "Knife Collection",
       "stars": 3,
       "signature": "Solomon Grundy",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 self-heal",
+          "minimum": 10,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Knife_Collection",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Basic unblockable chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "kryptonian-battle-suit",
@@ -1693,10 +2155,37 @@
       "name": "Kryptonian Battle Suit",
       "stars": 3,
       "signature": "Superman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Kryptonian_Battle_Suit",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 reflection chance 15–25% while blocking",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "kryptonian-rifle",
@@ -1704,10 +2193,38 @@
       "name": "Kryptonian Rifle",
       "stars": 3,
       "signature": "Zod",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP1 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP1",
+        "SP2"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Kryptonian_Rifle",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 splash damage 25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "lexcorp-mechsuit",
@@ -1715,10 +2232,38 @@
       "name": "Lexcorp Mechsuit",
       "stars": 3,
       "signature": "Lex Luthor",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP2"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Lexcorp_Mechsuit",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 reflection chance 15–25% while blocking",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        327,
+        550,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "lightning-cloak",
@@ -1726,10 +2271,38 @@
       "name": "Lightning Cloak",
       "stars": 3,
       "signature": "Shazam",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility",
+        "SP2"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Lightning_Cloak",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 splash damage 10–20%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "martian-hunter-garb",
@@ -1737,10 +2310,37 @@
       "name": "Martian Hunter Garb",
       "stars": 3,
       "signature": "Martian Manhunter",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Martian_Hunter_Garb",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Basic unblockable chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        5,
+        550,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "massive-sharpened-teeth",
@@ -1748,10 +2348,38 @@
       "name": "Massive Sharpened Teeth",
       "stars": 3,
       "signature": "Killer Croc",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic unblockable chance",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Massive_Sharpened_Teeth",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 critical chance 10–20%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "mutated-bone-spikes",
@@ -1759,10 +2387,38 @@
       "name": "Mutated Bone Spikes",
       "stars": 3,
       "signature": "Doomsday",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 self-heal",
+          "minimum": 10,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Mutated_Bone_Spikes",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Basic unblockable chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "nanocarbon-mask",
@@ -1770,10 +2426,38 @@
       "name": "Nanocarbon Mask",
       "stars": 3,
       "signature": "Batgirl",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Nanocarbon_Mask",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Critical damage boost 30–50%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        327,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "netherrealm-kama",
@@ -1781,10 +2465,37 @@
       "name": "Netherrealm Kama",
       "stars": 3,
       "signature": "Scorpion",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 35,
+          "maximum": 45,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Netherrealm_Kama",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 life drain chance 20–30%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        327,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "nth-metal-morningstar",
@@ -2005,7 +2716,16 @@
             0
           ]
         }
-      ]
+      ],
+      "signatureEffect": "SP2 splash damage 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        441,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "omega-battleplate",
@@ -2013,10 +2733,38 @@
       "name": "Omega Battleplate",
       "stars": 3,
       "signature": "Darkseid",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 crit chance",
+          "minimum": 20,
+          "maximum": 30,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "SP1"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Omega_Battleplate",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 reflection chance 15–25% while blocking",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        550,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "powered-eskrima-sticks",
@@ -2024,10 +2772,37 @@
       "name": "Powered Eskrima Sticks",
       "stars": 3,
       "signature": "Nightwing",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 35,
+          "maximum": 45,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Powered_Eskrima_Sticks",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Basic unblockable chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        441,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "promethium-longsword",
@@ -2035,10 +2810,37 @@
       "name": "Promethium Longsword",
       "stars": 3,
       "signature": "Deathstroke",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 50,
+          "maximum": 70,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Basic"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Promethium_Longsword",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Critical damage boost 30–50%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        5,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "silicon-carbide-batsuit",
@@ -2046,10 +2848,38 @@
       "name": "Silicon Carbide Batsuit",
       "stars": 3,
       "signature": "Batman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Silicon_Carbide_Batsuit",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Critical damage boost 30–50%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        550,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "supercharged-green-power-ring",
@@ -2057,10 +2887,38 @@
       "name": "Supercharged Green Power Ring",
       "stars": 3,
       "signature": "Green Lantern",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Extra block reduction",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Supercharged_Green_Power_Ring",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 reflection chance 15–25% while blocking",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        327,
+        550,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "supercharged-yellow-power-ring",
@@ -2068,10 +2926,38 @@
       "name": "Supercharged Yellow Power Ring",
       "stars": 3,
       "signature": "Sinestro",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Supercharged_Yellow_Power_Ring",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 life drain chance 20–30%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "thermafrost-necklace",
@@ -2079,10 +2965,37 @@
       "name": "Thermafrost Necklace",
       "stars": 3,
       "signature": "Killer Frost",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Power generation",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 special disable chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Thermafrost_Necklace",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 life drain chance 20–30%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        550,
+        5,
+        327,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "trident-of-poseidon",
@@ -2090,10 +3003,37 @@
       "name": "Trident of Poseidon",
       "stars": 3,
       "signature": "Aquaman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 stun chance",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Trident_of_Poseidon",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP1 splash damage 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        441,
+        441,
+        5,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "venom-injection-system",
@@ -2101,10 +3041,37 @@
       "name": "Venom Injection System",
       "stars": 3,
       "signature": "Bane",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 12,
+          "maximum": 22,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP1 self-heal",
+          "minimum": 10,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Venom_Injection_System",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "SP2 power drain chance 15–25%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        327,
+        5,
+        550,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "wonder-woman-s-lasso-of-truth",
@@ -2112,10 +3079,38 @@
       "name": "Wonder Woman's Lasso of Truth",
       "stars": 3,
       "signature": "Wonder Woman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "SP2 damage boost",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 self-heal",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "SP2",
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Wonder_Woman's_Lasso_of_Truth",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Tag-in power drain chance 15–35%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        135,
+        135,
+        63,
+        1
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "batman-s-cowl",
@@ -2123,10 +3118,38 @@
       "name": "Batman's Cowl",
       "stars": 3,
       "signature": "Batman",
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 8,
+          "maximum": 18,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 special disable chance",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Batman's_Cowl",
-      "evolutionCredits": 30000
+      "evolutionCredits": 30000,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "signatureEffect": "Tag-in stun chance 20–40%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star",
+      "fullShardTotal": [
+        134,
+        141,
+        63,
+        1
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Gear/4_Star"
     },
     {
       "id": "astro-harness",
@@ -2172,29 +3195,289 @@
       "evolutionCredits": 60000,
       "aliases": [
         "Astro Harness"
-      ]
+      ],
+      "steps": [
+        {
+          "credits": 1000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 2000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 3000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 4000,
+          "shards": [
+            10,
+            10,
+            10,
+            0
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 6000,
+          "shards": [
+            14,
+            14,
+            14,
+            0
+          ]
+        },
+        {
+          "credits": 7000,
+          "shards": [
+            16,
+            16,
+            16,
+            0
+          ]
+        },
+        {
+          "credits": 8000,
+          "shards": [
+            18,
+            18,
+            18,
+            0
+          ]
+        },
+        {
+          "credits": 9000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            24,
+            24,
+            24,
+            0
+          ]
+        },
+        {
+          "credits": 60000,
+          "shards": [
+            15,
+            15,
+            15,
+            5
+          ]
+        },
+        {
+          "credits": 5000,
+          "shards": [
+            4,
+            4,
+            4,
+            0
+          ]
+        },
+        {
+          "credits": 10000,
+          "shards": [
+            6,
+            6,
+            6,
+            0
+          ]
+        },
+        {
+          "credits": 15000,
+          "shards": [
+            8,
+            8,
+            8,
+            0
+          ]
+        },
+        {
+          "credits": 20000,
+          "shards": [
+            12,
+            12,
+            12,
+            0
+          ]
+        },
+        {
+          "credits": 25000,
+          "shards": [
+            20,
+            20,
+            20,
+            0
+          ]
+        },
+        {
+          "credits": 30000,
+          "shards": [
+            28,
+            28,
+            28,
+            0
+          ]
+        },
+        {
+          "credits": 35000,
+          "shards": [
+            36,
+            36,
+            36,
+            0
+          ]
+        },
+        {
+          "credits": 40000,
+          "shards": [
+            48,
+            48,
+            48,
+            0
+          ]
+        },
+        {
+          "credits": 45000,
+          "shards": [
+            60,
+            60,
+            60,
+            0
+          ]
+        },
+        {
+          "credits": 50000,
+          "shards": [
+            72,
+            72,
+            72,
+            0
+          ]
+        }
+      ],
+      "stepSource": "https://injustice-mobile.fandom.com/wiki/Astro-Harness?page=2",
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Astro-Harness?page=2"
     },
     {
       "id": "batman-ninja-helmet",
       "base": "Sengoku Helmet",
       "name": "Batman Ninja Helmet",
       "stars": 4,
-      "signature": null,
-      "effects": [],
-      "tags": [],
+      "signature": "Batman",
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Damage reduction per 5% stored power",
+          "minimum": 1,
+          "maximum": 2.3,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Power drain resistance chance",
+          "minimum": 25,
+          "maximum": 50,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Batman_Ninja_Helmet",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "summary": "Health increase and damage reduction tied to stored power.",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Batman_Ninja_Helmet",
+      "signatureEffect": "Critical chance increases by 1–3% per 10% stored power",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Batman_Ninja_Helmet"
     },
     {
       "id": "brandished-ninjato",
       "base": "Nightwing's Ninjato",
       "name": "Brandished Ninjato",
       "stars": 4,
-      "signature": null,
-      "effects": [],
-      "tags": [],
+      "signature": "Nightwing",
+      "effects": [
+        {
+          "label": "AoE damage redirected to wearer (50% absorption)",
+          "minimum": 60,
+          "maximum": 90,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Max health",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Power from received AoE damage",
+          "minimum": 150,
+          "maximum": 300,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Brandished_Ninjato",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "summary": "Redirects a portion of area damage to wearer; conditional power gain and Nightwing-specific reflection.",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Brandished_Ninjato",
+      "signatureEffect": "Damage reflection 6–16%",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Brandished_Ninjato"
     },
     {
       "id": "claw-of-horus",
@@ -2421,7 +3704,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Claw_of_Horus"
     },
     {
       "id": "cloak-of-destiny",
@@ -2649,7 +3939,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Cloak_of_Destiny"
     },
     {
       "id": "gauntlets-of-azrael",
@@ -2970,7 +4267,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Heart_of_Darkness"
     },
     {
       "id": "mother-box",
@@ -2978,21 +4282,63 @@
       "name": "Mother Box",
       "stars": 4,
       "signature": null,
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 8,
+          "maximum": 28,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 blink chance",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Start-of-match power drain chance",
+          "minimum": 50,
+          "maximum": 100,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Mother_Box",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Mother_Box"
     },
     {
       "id": "militarized-batmobile",
       "base": "The Batmobile",
       "name": "Militarized Batmobile",
       "stars": 4,
-      "signature": null,
-      "effects": [],
-      "tags": [],
+      "signature": "Batman",
+      "effects": [
+        {
+          "label": "Max health",
+          "minimum": 15,
+          "maximum": 25,
+          "evolved": false,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Militarized_Batmobile",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "summary": "Health boost; Batman-specific super move benefits include splash damage and temporary protection.",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Militarized_Batmobile",
+      "signatureEffect": "Super move damage +10–20%; evolved: super splash 20–25% and invulnerability 3–5 seconds after super",
+      "signatureSource": "https://injustice-mobile.fandom.com/wiki/Militarized_Batmobile"
     },
     {
       "id": "nekron-s-scythe",
@@ -3000,10 +4346,49 @@
       "name": "Nekron's Scythe",
       "stars": 4,
       "signature": null,
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic power steal below 15% health",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Damage against frozen or stunned enemies",
+          "minimum": 100,
+          "maximum": 200,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Basic lifedrain below 15% health",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Resurrection health after qualifying KO",
+          "minimum": 35,
+          "maximum": 65,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
+      "tags": [
+        "Basic",
+        "Utility",
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Nekron's_Scythe",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "summary": "Rewards qualifying knockouts with a resurrection effect; enhances damage against stunned opponents.",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Nekron's_Scythe"
     },
     {
       "id": "overpowered-5-u-93-r",
@@ -3011,10 +4396,40 @@
       "name": "Overpowered 5-U-93-R",
       "stars": 4,
       "signature": null,
-      "effects": [],
+      "effects": [
+        {
+          "label": "Basic damage boost",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Basic crit chance",
+          "minimum": 10,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender lifedrain chance",
+          "minimum": 50,
+          "maximum": 90,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender power drain",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
       "tags": [
         "Basic",
-        "Utility"
+        "Utility",
+        "Defensive"
       ],
       "source": "https://injustice-mobile.fandom.com/wiki/Overpowered_5-U-93-R",
       "summary": "Basic attack and combo-ender utility.",
@@ -3209,7 +4624,15 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Overpowered_5-U-93-R",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Overpowered_5-U-93-R"
     },
     {
       "id": "quake-engine",
@@ -3504,7 +4927,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Riddler's_Staff"
     },
     {
       "id": "scarecrow-s-ventilator-mask",
@@ -3513,9 +4943,13 @@
       "stars": 4,
       "signature": null,
       "effects": [],
-      "tags": [],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Scarecrow's_Ventilator_Mask",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "summary": "Reflects blocked specials. Reference maximum: 56% reflected damage and 36% reduction; minimum and upgrade ranges unverified.",
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Scarecrow's_Ventilator_Mask"
     },
     {
       "id": "soultaker-sword",
@@ -3523,10 +4957,38 @@
       "name": "Soultaker Sword",
       "stars": 4,
       "signature": null,
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Basic unblockable chance",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "SP2 lifedrain chance",
+          "minimum": 30,
+          "maximum": 50,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Damage stolen on KO (up to twice)",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
+      "tags": [
+        "Basic",
+        "SP2",
+        "Utility"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Soultaker_Sword",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Soultaker_Sword"
     },
     {
       "id": "tantu-totem",
@@ -3761,7 +5223,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Tantu_Totem"
     },
     {
       "id": "the-ibistick",
@@ -3997,7 +5466,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/The_Ibistick"
     },
     {
       "id": "the-master-s-death-cart",
@@ -4005,14 +5481,54 @@
       "name": "The Master's Death Cart",
       "stars": 4,
       "signature": null,
-      "effects": [],
+      "effects": [
+        {
+          "label": "Enemy block reduction after tag-in (6 seconds)",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Special splash damage",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Combo ender splash damage",
+          "minimum": 35,
+          "maximum": 35,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "Tag-in damage chance",
+          "minimum": 80,
+          "maximum": 100,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Tag-in damage amount",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
       "tags": [
         "Utility",
         "SP1",
-        "SP2"
+        "SP2",
+        "Basic"
       ],
       "source": "https://injustice-mobile.fandom.com/wiki/The_Master's_Death_Cart",
-      "summary": "Tag-in barrage and power gain; may apply effects from other gear during specials.",
+      "summary": "Tag-in barrage and power gain; certain special timings can transfer other gear effects.",
       "evolutionCredits": 60000,
       "steps": [
         {
@@ -4209,7 +5725,15 @@
         "Master Cart",
         "Master’s Death Cart",
         "Master's Death Cart"
-      ]
+      ],
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/The_Master's_Death_Cart",
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/The_Master's_Death_Cart"
     },
     {
       "id": "fourth-world-godly-chest-plate",
@@ -4436,7 +5960,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Chest_Plate"
     },
     {
       "id": "fourth-world-godly-helmet",
@@ -4664,7 +6195,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Helmet"
     },
     {
       "id": "fourth-world-godly-mace",
@@ -4892,7 +6430,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Fourth_World_Godly_Mace"
     },
     {
       "id": "league-of-assassins-adept-blade",
@@ -5125,7 +6670,14 @@
       "aliases": [
         "LoA Initiate Blade",
         "LoA Adept Blade"
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Blade"
     },
     {
       "id": "league-of-assassins-adept-hood",
@@ -5354,7 +6906,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Hood"
     },
     {
       "id": "league-of-assassins-adept-knives",
@@ -5586,7 +7145,14 @@
       "aliases": [
         "LoA Knives",
         "LoA Adept Knives"
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/League_of_Assassins_Adept_Knives"
     },
     {
       "id": "lexcorp-chest-armor-v2",
@@ -5819,7 +7385,14 @@
       "aliases": [
         "LexCorp Chest Armour V1",
         "LexCorp Chest Armour V2"
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/LexCorp_Chest_Armor_V2"
     },
     {
       "id": "lexcorp-gauntlets-v2",
@@ -6048,7 +7621,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/LexCorp_Gauntlets_V2"
     },
     {
       "id": "lexcorp-helmet-v2",
@@ -6280,7 +7860,14 @@
       "aliases": [
         "LexCorp Helmet Armor V2",
         "LexCorp Helmet Armour V2"
-      ]
+      ],
+      "fullShardTotal": [
+        5,
+        441,
+        441,
+        3
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/LexCorp_Helmet_V2"
     },
     {
       "id": "diablo-companion-card-evolved",
@@ -6288,13 +7875,34 @@
       "name": "Diablo Companion Card EVOLVED",
       "stars": 4,
       "signature": null,
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "DOT returned from specials during tag-in shield",
+          "minimum": 20,
+          "maximum": 40,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "DOT chance when receiving critical hit",
+          "minimum": 5,
+          "maximum": 15,
+          "evolved": true,
+          "unit": "%",
+          "conditional": true
+        }
+      ],
+      "tags": [
+        "DOT",
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Diablo_Companion_Card_EVOLVED",
       "evolutionCredits": null,
       "aliases": [
         "Diablo"
-      ]
+      ],
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Diablo_Companion_Card_EVOLVED"
     },
     {
       "id": "enchantress-companion-card-evolved",
@@ -6518,7 +8126,14 @@
             0
           ]
         }
-      ]
+      ],
+      "fullShardTotal": [
+        441,
+        441,
+        441,
+        5
+      ],
+      "totalSource": "https://injustice-mobile.fandom.com/wiki/Enchantress_Companion_Card_EVOLVED"
     },
     {
       "id": "killer-croc-companion-card-evolved",
@@ -6526,10 +8141,36 @@
       "name": "Killer Croc Companion Card EVOLVED",
       "stars": 4,
       "signature": null,
-      "effects": [],
-      "tags": [],
+      "effects": [
+        {
+          "label": "Special damage reduction",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%"
+        },
+        {
+          "label": "DOT reduction for Suicide Squad teammate",
+          "minimum": 10,
+          "maximum": 30,
+          "evolved": false,
+          "unit": "%",
+          "conditional": true
+        },
+        {
+          "label": "Basic damage reduction",
+          "minimum": 10,
+          "maximum": 20,
+          "evolved": true,
+          "unit": "%"
+        }
+      ],
+      "tags": [
+        "Defensive"
+      ],
       "source": "https://injustice-mobile.fandom.com/wiki/Killer_Croc_Companion_Card_EVOLVED",
-      "evolutionCredits": null
+      "evolutionCredits": null,
+      "effectSource": "https://injustice-mobile.fandom.com/wiki/Killer_Croc_Companion_Card_EVOLVED"
     }
   ]
 }

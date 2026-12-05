@@ -1,8 +1,8 @@
 {
-  "version": "11.1",
-  "reviewed": 56,
+  "version": "12.0",
+  "reviewed": 72,
   "catalogueCount": 144,
-  "note": "Selected passive summaries, not full descriptions; roles and points are heuristic. Missing profiles and unverified group membership are unknown. Conditional effects are not guaranteed. No combat or matchmaking stat changes. Some tags are deliberately incomplete (Justice League membership in particular).",
+  "note": "Selected passive summaries, not full descriptions; roles and points are heuristic. Missing profiles and unverified group membership are unknown. Conditional effects are not guaranteed. No combat or matchmaking stat changes. Some tags are deliberately incomplete (Justice League membership in particular). V12.0 expands source-backed profiles; roles and synergy weights remain heuristic.",
   "groupSource": "https://injustice-mobile.fandom.com/wiki/Teams",
   "profiles": {
     "lord-joker/batman-ninja": {
@@ -805,6 +805,188 @@
       "passive": "Starts the battle with two bars of power, enabling an immediate special.",
       "rules": [],
       "source": "https://injustice-mobile.fandom.com/wiki/Batman/Arkham_Origins"
+    },
+    "raven/prime": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Up to two times, falling below 20% health exchanges health with the active opponent; boss handling differs.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Raven/Prime",
+      "review": "12.0"
+    },
+    "darkseid/prime": {
+      "roles": [
+        "support",
+        "carry"
+      ],
+      "passive": "Bronze teammates gain 300% damage and health; this passive also affects matchmaking.",
+      "rules": [
+        {
+          "target": "group:bronze",
+          "points": 4,
+          "reason": "Bronze damage and health boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Darkseid/Prime",
+      "review": "12.0"
+    },
+    "superman/godfall": {
+      "roles": [
+        "utility"
+      ],
+      "passive": "Reflects basic attack damage while blocking and generates power from reflection.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/Godfall",
+      "review": "12.0"
+    },
+    "ares/prime": {
+      "roles": [
+        "carry",
+        "utility"
+      ],
+      "passive": "God Smack can temporarily prevent enemy blocking; knockout and avoidance exceptions apply.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Ares/Prime",
+      "review": "12.0"
+    },
+    "catwoman/batman-returns": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Boosts teammate damage over time from character effects; not all DOT sources receive the bonus.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Catwoman/Batman_Returns",
+      "review": "12.0"
+    },
+    "the-joker/the-killing-joke": {
+      "roles": [
+        "support"
+      ],
+      "passive": "On knockout, grants surviving teammates full power.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 3,
+          "reason": "Full power on Joker knockout (conditional)"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Joker/The_Killing_Joke",
+      "review": "12.0"
+    },
+    "green-lantern/prime": {
+      "roles": [
+        "utility"
+      ],
+      "passive": "Gains defensive protection at low health.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Green_Lantern/Prime",
+      "review": "12.0"
+    },
+    "doomsday/containment": {
+      "roles": [
+        "utility"
+      ],
+      "passive": "Can revive three times per match, restoring half health and power and gaining damage.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Doomsday/Containment",
+      "review": "12.0"
+    },
+    "deathstroke/arkham-origins": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "A perfect 200% SP1 minigame makes Point Blank unblockable and a critical hit.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Deathstroke/Arkham_Origins",
+      "review": "12.0"
+    },
+    "lex-luthor/prime": {
+      "roles": [
+        "support",
+        "utility"
+      ],
+      "passive": "Provides a team-wide damage boost.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team damage boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Lex_Luthor/Prime",
+      "review": "12.0"
+    },
+    "harley-quinn/prime": {
+      "roles": [
+        "support"
+      ],
+      "passive": "Provides damage support to herself and eligible Joker teammates.",
+      "rules": [
+        {
+          "target": "group:joker",
+          "points": 3,
+          "reason": "Joker damage boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/Harley_Quinn/Prime",
+      "review": "12.0"
+    },
+    "the-flash/regime": {
+      "roles": [
+        "support",
+        "carry"
+      ],
+      "passive": "Increases attack speed for the entire team.",
+      "rules": [
+        {
+          "target": "all",
+          "points": 2,
+          "reason": "Team attack speed boost"
+        }
+      ],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Flash/Regime",
+      "review": "12.0"
+    },
+    "the-flash/prime": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Passive improves his own attack speed.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/The_Flash/Prime",
+      "review": "12.0"
+    },
+    "superman/dawn-of-justice": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Can disable enemy equipment with his passive.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/Dawn_of_Justice",
+      "review": "12.0"
+    },
+    "superman/new-52": {
+      "roles": [
+        "carry"
+      ],
+      "passive": "Gaining power builds a basic attack damage bonus; excess power can contribute.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Superman/New_52",
+      "review": "12.0"
+    },
+    "static/prime": {
+      "roles": [
+        "utility",
+        "carry"
+      ],
+      "passive": "Gains power by blocking specials, even when normal generation is suppressed.",
+      "rules": [],
+      "source": "https://injustice-mobile.fandom.com/wiki/Static/Prime",
+      "review": "12.0"
     }
   },
   "groups": {
@@ -900,9 +1082,12 @@
       "female"
     ],
     "catwoman/regime": [
-      "female"
+      "female",
+      "bronze"
     ],
-    "cyborg/prime": [],
+    "cyborg/prime": [
+      "bronze"
+    ],
     "cyborg/regime": [],
     "cyborg/teen-titans": [],
     "darkseid/prime": [],
@@ -927,7 +1112,8 @@
       "gunner"
     ],
     "deathstroke/insurgency": [
-      "gunner"
+      "gunner",
+      "bronze"
     ],
     "deathstroke/red-son": [
       "red-son",
@@ -942,13 +1128,16 @@
     "general-zod/man-of-steel": [],
     "green-arrow/prime": [],
     "green-arrow/arrow": [],
-    "green-arrow/insurgency": [],
+    "green-arrow/insurgency": [
+      "bronze"
+    ],
     "green-arrow/rebirth": [
       "rebirth",
       "tag-trigger"
     ],
     "green-lantern/prime": [
-      "green-lantern"
+      "green-lantern",
+      "bronze"
     ],
     "green-lantern/john-stewart": [
       "green-lantern"
@@ -956,7 +1145,8 @@
     "green-lantern/new-52": [
       "new-52",
       "green-lantern",
-      "shazam-eligible"
+      "shazam-eligible",
+      "bronze"
     ],
     "green-lantern/red-son": [
       "red-son",
@@ -972,7 +1162,8 @@
     "hal-jordan/yellow-lantern": [],
     "harley-quinn/prime": [
       "gunner",
-      "female"
+      "female",
+      "bronze"
     ],
     "harley-quinn/animated": [
       "gunner",
@@ -1030,7 +1221,9 @@
     "killer-frost/regime": [
       "female"
     ],
-    "lex-luthor/prime": [],
+    "lex-luthor/prime": [
+      "bronze"
+    ],
     "lex-luthor/insurgency": [],
     "lex-luthor/krypto": [],
     "lobo/prime": [
@@ -1048,7 +1241,9 @@
     "martian-manhunter/blackest-night": [
       "blackest-night"
     ],
-    "nightwing/prime": [],
+    "nightwing/prime": [
+      "bronze"
+    ],
     "nightwing/batman-ninja": [
       "ninja"
     ],
@@ -1082,7 +1277,9 @@
       "new-52",
       "shazam-eligible"
     ],
-    "sinestro/prime": [],
+    "sinestro/prime": [
+      "bronze"
+    ],
     "sinestro/antimatter": [],
     "sinestro/green-lantern": [
       "green-lantern"
@@ -1096,7 +1293,9 @@
     "solomon-grundy/red-son": [
       "red-son"
     ],
-    "solomon-grundy/regime": [],
+    "solomon-grundy/regime": [
+      "bronze"
+    ],
     "static/prime": [],
     "superman/prime": [],
     "superman/blackest-night": [
@@ -1127,7 +1326,8 @@
     ],
     "the-batman-who-laughs/metal": [],
     "the-flash/prime": [
-      "wally-eligible"
+      "wally-eligible",
+      "bronze"
     ],
     "the-flash/blackest-night": [
       "blackest-night",
@@ -1147,7 +1347,8 @@
     "the-flash/new-52": [
       "new-52",
       "shazam-eligible",
-      "wally-eligible"
+      "wally-eligible",
+      "bronze"
     ],
     "the-flash/regime": [
       "wally-eligible"

@@ -1,9 +1,10 @@
 {
   "name": "injustice-dashboard",
-  "version": "11.6.0",
+  "version": "12.0.0",
   "private": true,
   "scripts": {
-    "vendor:d3": "node vendor-d3.cjs"
+    "vendor:d3": "node vendor-d3.cjs",
+    "validate:data": "node validate-data.cjs"
   },
   "devDependencies": {
     "d3": "7.9.0"
