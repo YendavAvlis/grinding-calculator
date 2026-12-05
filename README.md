@@ -209,3 +209,15 @@ V13.0 keeps the 17 main navigation sections and 46 original top-level tool panel
 Existing panel and form DOM nodes are not moved or reconstructed; draft transfers reveal their destination panel before scrolling or focusing. The default tools are the collection, season goals, original session planner, saved gear presets, upgrade impact and recorded opponent analysis where applicable. No algorithm, catalogue, battle record or energy-management change is intended.
 
 Upgrade from V12.8 by replacing the seven files in the V13.0 patch. Keep `vendor/d3.min.js`. Export a backup before upgrading and do not clear site data. The standalone HTML uses the existing SVG chart fallback. Android PWA, live OCR and the real D3.js branch have not been tested in this environment.
+
+### V13.5 — cumulative UX update (V13.1, V13.2, V13.4, V13.5)
+
+Upgrade from V13.0 by replacing the patch files in the existing Pages directory. Keep the existing `vendor/d3.min.js`. Export a backup before deploying. No guided workflows or contextual-help engine is included.
+
+- Essential inputs stay visible; selected optional settings are expandable, retaining their values. Promotion resource controls expand per character. The resource budget editor and detailed season goals are collapsible.
+- Use the star in the sticky tool navigation to pin tools/subsections, customise favourites and reopen recent destinations. Find tool also shows favourites and recents.
+- Overview > Season goals contains a configurable command centre, including direct leaderboard BR editing through the original calculator field. The update and immediate undo use the existing calculator storage; no battle logs are added. Widgets can be selected/reordered, or choose a preset dashboard profile.
+- Settings & backup > Display (also More > Display & dashboard) controls density, font size and enhanced contrast. Inventory actions opens a bottom sheet on mobile, with real sorting/filter shortcuts. Selected primary actions are sticky, tables scroll horizontally, keyboard focus is visible, and actual OCR processing has a loading indicator. Undo is limited to supported BR and preference changes, not deletion of battle records.
+- New display preferences are device-local under `injustice-dashboard:ux-plus:v1`; they are not included in the existing JSON data backup. All previous storage and game data schemas are unchanged. Forecasts use the existing cutoff model and configured closing time, which should be verified. Existing intelligence engines and data are unchanged.
+- Validation: `npm run validate:data`, `npm run test:resources`, `npm run test:roster`, `npm run test:advanced`.
+- Browser interaction tests used Chromium and simulated localStorage at 320, 390 and 1440px. Native Android, live OCR, D3 and full assistive-technology auditing were not verified.
