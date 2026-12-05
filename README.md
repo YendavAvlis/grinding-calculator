@@ -142,3 +142,7 @@ The heuristic weights favor effect categories appropriate to SP1/SP2/basic carri
 Sources: existing V11.1 and V11.3 catalogue references; https://injustice-mobile.fandom.com/wiki/The_Master%27s_Death_Cart ; https://injustice-mobile.fandom.com/wiki/Claw_of_Horus ; https://injustice-mobile.fandom.com/wiki/Tantu_Totem ; https://injustice-mobile.fandom.com/wiki/Batgirl/Arkham_Knight ; https://injustice-mobile.fandom.com/wiki/Batgirl/Cassandra_Cain .
 
 Deploy by replacing files in the existing repository and keeping vendor/d3.min.js. Export backup first.
+
+## V11.5 — Opponent Counter-Strategy Engine
+
+Open Opponent analysis. Select up to three enemy cards and their observed gear forms; unknown and confirmed empty are separate. Example faction lineups never assume gear ownership. Review the 13 curated threat types, conditional counters, source links and passive options in saved teams. Choose your team, combat styles, unlocked slots and reserved gear, then analyze. The counter search reuses the V11.4 shortlisted beam search with matchup-specific scoring adjustments. Scores are heuristic, conservative across all enemies, not win probabilities or guaranteed optima. The current build is compared using recorded gear stages; unverified gear is excluded. Prepare a preset draft and save/apply only after review. Scouting does not alter storage or historical records. Existing opponent history filters provide descriptive ladder counts only. Unmodeled effects, unknown stages, enemy AI and actual passive activation are not simulated.

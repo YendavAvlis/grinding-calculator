@@ -1,10 +1,10 @@
 'use strict';
-const RELEASE='11.4';
+const RELEASE='11.5';
 const CACHE=`injustice-dashboard-v${RELEASE}-shell`;
 const ROOT=new URL('./',self.location.href);
 const url=p=>new URL(p,ROOT).href;
 const INDEX=url('index.html');
-const CORE=['style.css','script.js','tracker.js','charts.js','analytics.js','characters.js','synergy.js','supports.js','gears.js','loadouts.js'].map(p=>url(`${p}?v=${RELEASE}`));
+const CORE=['style.css','script.js','tracker.js','charts.js','analytics.js','characters.js','synergy.js','supports.js','gears.js','loadouts.js','counters.js'].map(p=>url(`${p}?v=${RELEASE}`));
 const D3=url(`vendor/d3.min.js?v=${RELEASE}`);
 const ASSETS=[INDEX,...CORE,...['manifest.webmanifest','icon-192.png','icon-512.png','characters.json','synergy.json','supports.json','gears.json'].map(url)];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
