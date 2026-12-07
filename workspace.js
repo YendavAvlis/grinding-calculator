@@ -54,5 +54,5 @@ window.WorkspaceUX=(()=>{
  // A search shortcut at the top of More; existing custom shortcuts and navigation remain intact.
  const moreSearch=btn('action ux-more-search','Find a tool or subsection',()=>{$('mobile-menu').close();open('global');});document.querySelector('.mobile-menu-body').prepend(moreSearch);
  initialized=true;apply();window.UXPlus?.init({groups,activate,selected:()=>selected(group()),current:()=>current,reveal,jump});}
- return {init,enter,refresh,reveal};
+ return {init,enter,refresh,reveal,openTools:()=>open('local')};
 })();

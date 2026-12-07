@@ -266,3 +266,7 @@ Validation performed in the development environment: Node syntax checks, all eng
 ## PWA V13.7.1 — Intelligence Studio mobile layout patch
 
 Scoped responsive form styles across all five Intelligence Studio panels, including generated fight fields, larger dark-theme controls, single-column layouts in narrow content areas, full-width mobile actions, responsive chart/KPI layouts, keyboard-focusable scrollable tables and calendar. Updated release and service-worker cache version. Storage keys, schemas and gameplay algorithms remain unchanged. Upload only changed files or the full source; do not clear site data.
+
+## PWA V13.7.2 — Intelligence Studio draft cancellation
+
+Route, event and goal editors now provide separate Clear form and Cancel / back to tools actions. Both discard only the current unsaved draft, reset editing state and preserve saved records; Cancel opens the Intelligence Studio tool directory without form validation or submission. Cache and asset versions updated; storage keys and schemas unchanged.
