@@ -814,3 +814,38 @@ html[data-ux-text="large"] #mobile-menu .mobile-menu-utilities {grid-template-co
 
 /* V13.7 Intelligence Studio: scoped to new views. */
 .ix-panel .ix-output{display:grid;gap:12px;margin:12px 0;min-width:0}.ix-panel .analysis-card{overflow-wrap:anywhere}.ix-panel textarea{width:100%;font:inherit}.ix-panel progress{width:100%;height:10px;accent-color:#56a6f5}.ix-panel .ix-chart svg{width:100%;max-width:660px;height:auto;display:block}.ix-panel #ix-calendar{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center}.ix-panel .ix-day{min-height:60px;border:1px solid rgba(128,128,128,.35);border-radius:5px;padding:4px;min-width:0;text-align:left}.ix-panel .ix-day small{display:block;font-size:.7rem;overflow-wrap:anywhere;margin-top:4px}.ix-panel .ix-today{outline:2px solid #56a6f5;outline-offset:-2px}.ix-panel .check-label{display:flex;align-items:center;gap:8px;margin:5px 0}.ix-panel .check-label input{width:auto}.ix-panel #ix-fight-fields:empty{display:none}.ix-panel a{color:#56a6f5}.ix-panel .entry-grid{margin:12px 0}.ix-panel h3{margin-top:16px}.ix-panel .analysis-card h3{margin-top:0}.ix-panel [role=status]{min-height:1.2em}@media(max-width:600px){.ix-panel .ix-day{min-height:44px;padding:2px}.ix-panel .ix-day small{font-size:.62rem}.ix-panel #ix-calendar{gap:2px;font-size:.72rem}}
+
+/* V13.7.1 — Intelligence Studio responsive controls, scoped to the five panels. */
+.ix-panel { min-width:0; max-width:100%; container-type:inline-size; }
+.ix-panel :is(form,.section-head>div,.ix-output,.analysis-card,.ix-chart,.entry-grid,.tracker-kpis,.actions) { min-width:0; max-width:100%; }
+.ix-panel :is(h2,h3,p,strong,.helper,a) { overflow-wrap:anywhere; }
+.ix-panel label:not(.check-label) { display:grid; grid-template-columns:minmax(0,1fr); align-content:start; gap:8px; min-width:0; max-width:100%; color:var(--muted); font-size:.85rem; font-weight:650; }
+.ix-panel :is(input:not([type=checkbox]),select,textarea) { display:block; width:100%; min-width:0; max-width:100%; min-height:48px; padding:11px 12px; border:1px solid var(--border); border-radius:10px; background:var(--panel-2); color:var(--text); color-scheme:dark; font:inherit; font-size:1rem; box-sizing:border-box; }
+.ix-panel select { text-overflow:ellipsis; }
+.ix-panel textarea { min-height:88px; resize:vertical; }
+.ix-panel :is(input,select,textarea,button,.table-wrap,#ix-calendar):focus-visible { outline:2px solid #65da8c; outline-offset:2px; }
+.ix-panel .entry-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; margin:16px 0; }
+.ix-panel .actions { gap:10px; margin:14px 0; align-items:stretch; }
+.ix-panel .action { min-height:48px; min-width:0; max-width:100%; padding:11px 14px; white-space:normal; overflow-wrap:anywhere; }
+.ix-panel .check-label { display:flex; align-items:center; gap:10px; min-height:44px; min-width:0; overflow-wrap:anywhere; }
+.ix-panel .check-label input[type=checkbox] { flex:0 0 20px; width:20px; height:20px; margin:0; accent-color:#65da8c; }
+.ix-panel .tracker-kpis { grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
+.ix-panel .tracker-kpis .analysis-card { margin:0; }
+.ix-panel .table-wrap { width:100%; min-width:0; max-width:100%; overflow-x:auto; }
+.ix-panel .tracker-table { min-width:max-content; }
+.ix-panel .ix-chart svg { display:block; width:100%; max-width:660px; height:auto; }
+.ix-panel #ix-calendar { min-width:0; max-width:100%; overflow-x:auto; grid-template-columns:repeat(7,minmax(70px,1fr)); gap:4px; padding:2px; }
+.ix-panel .ix-day { min-height:56px; padding:5px; }
+.ix-panel .ix-day small { font-size:.72rem; line-height:1.35; overflow-wrap:anywhere; }
+.ix-panel .ix-scroll-hint { display:none; }
+@media(max-width:640px) {
+  .ix-panel .entry-grid,.ix-panel .tracker-kpis { grid-template-columns:minmax(0,1fr); }
+  .ix-panel .actions .action { flex:1 1 100%; }
+  .ix-panel .ix-scroll-hint { display:block; }
+}
+/* Also handle narrow desktop content areas when the sidebar is expanded. */
+@container (max-width:520px) {
+  .ix-panel .entry-grid,.ix-panel .tracker-kpis { grid-template-columns:minmax(0,1fr); }
+  .ix-panel .actions .action { flex:1 1 100%; }
+  .ix-panel .ix-scroll-hint { display:block; }
+}

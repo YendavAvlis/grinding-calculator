@@ -262,3 +262,7 @@ New records are stored under `dashboard.intelligence` (schema version 1) in the 
 - Reload and confirm saved records remain. Export JSON, restore to a separate test browser profile, and confirm new records are preserved. Test that malformed intelligence data and restores during an active/paused timer are rejected. Disconnect after installation and reload to confirm offline operation.
 
 Validation performed in the development environment: Node syntax checks, all engine test suites, and static HTML/navigation/PWA asset checks. Interactive Chromium navigation was blocked by the environment's URL policy, so browser/device and service-worker installation acceptance checks remain outstanding.
+
+## PWA V13.7.1 — Intelligence Studio mobile layout patch
+
+Scoped responsive form styles across all five Intelligence Studio panels, including generated fight fields, larger dark-theme controls, single-column layouts in narrow content areas, full-width mobile actions, responsive chart/KPI layouts, keyboard-focusable scrollable tables and calendar. Updated release and service-worker cache version. Storage keys, schemas and gameplay algorithms remain unchanged. Upload only changed files or the full source; do not clear site data.
