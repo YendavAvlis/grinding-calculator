@@ -229,3 +229,36 @@ Selected read-only results are deferred while their workspace is hidden, and coa
 
 ### V13.6.1 — More menu spacing
 Equal-width utility shortcuts, 12px gaps, 20px separation from the navigation groups, and stacked shortcuts on narrow screens or large text. No gameplay logic or storage changes.
+
+## PWA V13.7.0 — Intelligence Studio
+
+Five new tools are grouped under **Intelligence Studio** in the desktop sidebar and mobile More menu. This is an independent web/PWA release, not an Android APK or native-app upgrade. The original dashboard storage key and existing calculators are retained. No external account, backend, React migration or sync is required.
+
+- **Character acquisition:** all 144 catalogue cards can be selected; nine starter community-reference routes cover Cassandra Cain Batgirl, Arkham Knight Batgirl, Red Son Batman, Deathstroke and Green Lantern. Other routes can be entered/edited/deleted with source, evidence, currency, cost and optional odds. The binomial simulator estimates the probability of at least the requested number of target copies, expected copies, 90% pack count (within 10,000), cost and savings gap against saved resource balances/reserves. The D3 plot uses the same assumptions. No individual drop rates are supplied as fact. First-copy restrictions, current pack availability, and current prices require in-game verification. The simulator assumes independent constant-probability pack openings with at most one target copy per opening.
+- **Fight-by-fight:** save a ladder in the existing Battle Log, then select it and annotate each attempted fight with BR, duration, opponent lineup, gear, loss cause and counter notes. The attempt sequence is inherited from the existing completed/defeated ladder model; interrupted ladders need a future separate model. Unknown per-fight rewards may remain blank. Complete BR breakdowns must reconcile with the ladder total. Fight details do not alter the existing log or calculator BR. Edited/deleted ladder records with inconsistent snapshots are excluded from analytics until reviewed or removed.
+- **Unified strategy:** choose objective, mode, season, minimum timed attempts, and time budget. Rankings use current-build timed logs only, show completion and historical BR/hour and available measured team power, and combine loss evidence, saved resource recommendations (including stale-candidate checks), roadmap priorities and calendar watches. Existing session/power/counter/advisor tools remain authoritative for their specialised calculations. This is not an exact battle prediction or a joint gear-allocation solver; the simple time-budget scenario assumes repeated historical performance and does not model energy.
+- **Event calendar:** manually maintain a month view, event type, start/end, evidence status, source and notes. Suggested watches are opt-in and undated. Confirmed dates require source and start date; the application does not independently validate source contents or fetch live schedules. No notifications are scheduled by this release.
+- **Progression roadmap:** one goal per card, elite/level targets, spare copies, priority, notes and manual support/gear/team/testing milestones. Ownership, level and elite milestones derive from uniquely confirmed inventory; promotion copies use the existing promotion engine. Unknown inventory is not treated as proof of absence. Acquisition links open the card's route panel. No actual promotions or game transactions occur.
+
+### Data and compatibility
+
+New records are stored under `dashboard.intelligence` (schema version 1) in the existing localStorage state; existing JSON backups without this field load with empty new modules. New JSON backup exports include the field; imports validate its structural bounds. A single localStorage write persists new module records before publishing them to in-memory state. Invalid legacy intelligence data, if encountered at startup, is preserved under `intelligenceRecovery` in JSON exports and a clean module state is used. Restore now rejects active or paused timers. The existing calculator/dashboard backup format remains version 10.5 for backwards compatibility; app release and service-worker cache are 13.7.0. This release does not replace the entire legacy storage layer with IndexedDB or implement automatic recovery snapshots.
+
+### Run and deploy
+
+1. Export a JSON backup from your existing PWA before updating. Keep the old source and backup separately.
+2. Extract the release; from the folder containing `index.html`, run `python -m http.server 8080` and open `http://localhost:8080/`, or deploy all files at the same existing GitHub Pages path. Do not publish only `index.html`; the new JS, existing catalogue data, local D3 and service worker are required.
+3. Run `npm test` (data validation and all four engine suites). No new npm runtime dependency is required.
+4. For GitHub Pages, first use a branch or backup copy; verify the new version label and test against a copy of your backup before replacing your production site. Existing local data remains tied to browser/origin; changing host/path/browser may require restoring your backup.
+
+### Acceptance checklist (device/browser)
+
+- Open the new Intelligence Studio on desktop and mobile; switch between all five tools, search for them and test mobile shortcuts.
+- Select Cassandra Cain Batgirl. Verify the 800 Nth Metal reference, unknown odds, and source. Try hypothetical 20% odds, five packs, one copy: 67.23% and 4,000 Nth Metal. Add/edit/remove a personal route.
+- Create a test Standard ladder (two wins, 8,000 BR). Annotate 4,000 + 4,000 + 0 BR, log a cause on fight 3, save and confirm calculator BR is unchanged. Reject a mismatched total. Edit the ladder and verify old annotations are excluded until reviewed.
+- Add suggested watches; confirm unknown dates remain unknown. Add a dated test event with source, verify calendar placement and filter. Edit/remove it.
+- Set a goal, check a manual milestone, and verify progress updates when inventory is confirmed. Check Metal limits and duplicate goal prevention.
+- Generate a strategy using a matching current-build timed log and minimum sample 1. Verify ranking, BR/h, loss cause, goals and resource signals; use a changed build to confirm stale history is excluded.
+- Reload and confirm saved records remain. Export JSON, restore to a separate test browser profile, and confirm new records are preserved. Test that malformed intelligence data and restores during an active/paused timer are rejected. Disconnect after installation and reload to confirm offline operation.
+
+Validation performed in the development environment: Node syntax checks, all engine test suites, and static HTML/navigation/PWA asset checks. Interactive Chromium navigation was blocked by the environment's URL policy, so browser/device and service-worker installation acceptance checks remain outstanding.
