@@ -1,3 +1,23 @@
+# V13.9.0 — Resource Transaction Ledger
+
+Upgrade directly from V13.8.1. Export a JSON backup, finish active or paused timers, then upload all patch files to the repository root. Keep vendor and existing catalogues unchanged. Open Intelligence Studio → Resource transaction ledger (or search “ledger”).
+
+## Workflow
+
+1. Reconcile: enter the observed in-game opening balance for each tracked resource. Unknown is not zero. Existing resource-advisor planning balances can be copied for review but are not automatically treated as confirmed inventory.
+2. Transactions: record received income or actual expenditure; quick single-resource entry or show all resources for atomic multi-resource postings. Optional farming minutes support income/hour estimates. Corrections retain the original and a reversal entry. Negative or unknown balances and invalid records are rejected. No game actions are performed by this PWA.
+3. Budgets & goals: reserve explicit amounts toward savings targets and set calendar-month spending limits. Goal reservations are additional to existing investment-advisor reserves, not spending. Real expenses and reconciliations may cause reserve shortfalls; the overview flags them and spendable funds clamp to zero. Monthly limits are advisory, not a restriction on actual game transactions.
+4. Analytics: seven-, thirty-, ninety-day reports by resource, D3 income/expense bars, balance history, spending donut and category totals, average income, savings rate, monthly budget remaining, and timed farming rates. Opening balances, reconciliation adjustments and reversed transactions do not count as income or expenses.
+5. Forecast: choose target and weekly income/expense or use recorded averages since the opening balance (up to 30 days). This is a constant-rate scenario, not guaranteed earnings.
+6. Investment ROI: choose a confirmed expense, team, battle mode and before/after date window. Timed logs measure observed BR/hour, completion rate and mean duration; the purchase date is excluded. Different builds, opponents and sample sizes can confound comparisons. No causal ROI is claimed.
+7. Integrations: acquisition and resource-advisor candidates open editable expense drafts; events open reward drafts; character roadmap opens a savings-goal draft. No transaction is posted until confirmed. Acquisition and Unified Strategy use ledger-confirmed balances and goal reservations, with planning balances retained only for resources without opening records. Existing advisor reserves remain separate. The ledger never changes character/gear ownership or Battle Rating. Cost estimates and forecasts never deduct actual resources.
+
+Data: the additive `dashboard.ledger` field uses the existing localStorage key and existing JSON backup envelope. Strict validation rejects invalid ledger imports; older backups initialize an empty ledger. A corrupt stored ledger is preserved as `ledgerRecovery` and new ledger writes are blocked. Backups are full replacements, not merges. Maximum 5,000 transaction records and 100 goals; history displays up to 100 matches at once. All balances are non-negative integers up to one billion. No external dependencies, cloud sync, automatic game extraction or automated deductions. Use the same browser origin and avoid clearing site data. Cross-tab concurrency is not addressed by this patch.
+
+Tests: `npm test` (includes `test:ledger`). Chromium interaction checks with the real source scripts and simulated localStorage covered opening balances, transactions, goals, budgets, charts, forecasts, advisor integration, reconciliation, reversal, reload, and 28 panel/viewport layout checks. Real installed PWA/service-worker and device acceptance tests remain outstanding.
+
+---
+
 # Injustice Dashboard — V11.6
 
 ## V11.6 — Performance-based Team Optimisation

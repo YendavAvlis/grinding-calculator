@@ -1,6 +1,6 @@
 {
   "name": "injustice-dashboard",
-  "version": "13.8.1",
+  "version": "13.9.0",
   "private": true,
   "scripts": {
     "vendor:d3": "node vendor-d3.cjs",
@@ -9,7 +9,8 @@
     "test:roster": "node test-roster.cjs",
     "test:advanced": "node test-advanced.cjs",
     "test:intelligence": "node test-intelligence.cjs",
-    "test": "npm run validate:data && npm run test:resources && npm run test:roster && npm run test:advanced && npm run test:intelligence"
+    "test": "npm run validate:data && npm run test:resources && npm run test:roster && npm run test:advanced && npm run test:intelligence && npm run test:ledger",
+    "test:ledger": "node test-ledger.cjs"
   },
   "devDependencies": {
     "d3": "7.9.0"
