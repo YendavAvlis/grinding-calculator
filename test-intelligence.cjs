@@ -11,3 +11,22 @@ const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);assert.equal(ids.le
 
 // Live fight recording: persisted active-time boundary, terminal outcomes, and bonus reconciliation.
 {const draft={id:'live-1',season:'s',date:'2026-12-08',teamName:'Team',build:[1,2,3].map(i=>({name:'Card '+i,gears:'',elite:'0'})),boundary:0,rows:[]};const fields={result:'win',br:4000,opponents:'',gear:'',cause:'',notes:''};assert(E.validLive(draft,'standard'));assert.throws(()=>E.liveFinish(draft,'standard',0,0,0));const first=E.liveRecord(draft,'standard',40000,fields);assert.equal(first.rows[0].seconds,40);assert.equal(draft.rows.length,0);const second=E.liveRecord(JSON.parse(JSON.stringify(first)),'standard',65000,fields);assert.equal(second.rows[1].seconds,25);const end=E.liveRecord(second,'standard',100000,fields);assert(E.liveComplete(end,'standard'));assert.throws(()=>E.liveRecord(end,'standard',110000,fields));assert.throws(()=>E.liveFinish(end,'standard',100000,12000,3000));const log=E.liveFinish(end,'standard',100000,15000,3000);assert.equal(log.id,draft.id);assert.equal(log.br,15000);assert.equal(log.wins,3);assert.equal(log.addedBR,false);const annotation={id:log.id,signature:E.signature(log),rows:end.rows,bonus:3000};assert(E.valid({...E.initial(),fights:[annotation]}));assert.equal(E.fightStats([annotation],[log]).runs,1);const loss=E.liveRecord(first,'standard',70000,{...fields,result:'loss',br:0});assert(E.liveComplete(loss,'standard'));assert.equal(E.liveFinish(loss,'standard',70000,4000,0).wins,1);assert.throws(()=>E.liveRecord(first,'standard',30000,fields));assert.equal(E.liveFinish(end,'standard',100000,15000,null).br,15000);assert.throws(()=>E.liveFinish(end,'standard',100000,11000,null));console.log('PASS live timing, persistence round trip, terminal outcomes and bonus reconciliation');}
+// V13.8.1 manual timing, held clock, correction, auto-next, undo and legacy compatibility.
+{
+ const base={id:'compact',season:'s',date:'2026-12-08',teamName:'Team',build:[1,2,3].map(i=>({name:'Card '+i,gears:''})),boundary:0,rows:[],timing:E.newTiming()};
+ const fields={result:'win',br:4000,opponents:'A',gear:'Tantu',cause:'',notes:''};
+ assert.equal(E.fightElapsed(base,5000),0);assert.throws(()=>E.liveRecord(base,'standard',5000,fields));
+ let d=E.controlFight(base,'standard',5000,'start');assert.equal(E.fightElapsed(d,15000),10000);
+ d=E.controlFight(d,'standard',15000,'hold');assert.equal(E.fightElapsed(d,40000),10000);
+ d=JSON.parse(JSON.stringify(d));assert(E.validLive(d,'standard'));assert.equal(E.fightElapsed(d,50000),10000);
+ d=E.controlFight(d,'standard',40000,'start');d=E.controlFight(d,'standard',45000,'hold');assert.equal(E.fightElapsed(d,60000),15000);
+ assert.throws(()=>E.controlFight(d,'standard',60000,'correct',-1));d=E.controlFight(d,'standard',60000,'correct',14);
+ d=E.liveRecord(d,'standard',65000,fields);assert.equal(d.rows[0].seconds,14);assert.equal(d.timing.phase,'ready');assert.equal(E.fightElapsed(d,70000),0);
+ d=E.controlFight(d,'standard',70000,'start');d=E.controlFight(d,'standard',75000,'reset');assert.equal(d.rows.length,1);assert.equal(E.fightElapsed(d,90000),0);
+ d=E.controlFight(d,'standard',90000,'mode','auto');d=E.controlFight(d,'standard',90000,'start');d=E.liveRecord(d,'standard',110000,fields);assert.equal(d.rows[1].seconds,20);assert.equal(d.timing.phase,'running');assert.equal(E.fightElapsed(d,113000),3000);
+ d=E.liveRecord(d,'standard',130000,{...fields,result:'loss',br:0});assert(E.liveComplete(d,'standard'));d=E.undoFight(d,'standard',130000);assert.equal(d.rows.length,2);assert.equal(d.timing.phase,'held');assert.equal(E.fightElapsed(d,140000),20000);assert(!E.liveComplete(d,'standard'));
+ d=E.liveRecord(d,'standard',140000,fields);assert.equal(d.rows[2].seconds,20);assert.equal(E.liveFinish(d,'standard',140000,15000,3000).br,15000);assert.equal(E.liveFinish(d,'standard',140000,15000,3000).addedBR,false);
+ const legacy={...base};delete legacy.timing;assert.equal(E.fightElapsed(legacy,9000),9000);assert.equal(E.liveRecord(legacy,'standard',9000,fields).rows[0].seconds,9);
+ assert(!E.validTiming({...E.newTiming(),phase:'running',anchor:null}));assert(!E.validLive({...base,timing:{mode:'manual',phase:'held',ms:-1,anchor:null}},'standard'));
+ console.log('PASS compact manual start/stop/resume, elapsed correction, persistence, auto-next, reset, undo terminal result, legacy draft and BR reconciliation');
+}
