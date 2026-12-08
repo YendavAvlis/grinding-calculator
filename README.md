@@ -270,3 +270,6 @@ Scoped responsive form styles across all five Intelligence Studio panels, includ
 ## PWA V13.7.2 — Intelligence Studio draft cancellation
 
 Route, event and goal editors now provide separate Clear form and Cancel / back to tools actions. Both discard only the current unsaved draft, reset editing state and preserve saved records; Cancel opens the Intelligence Studio tool directory without form validation or submission. Cache and asset versions updated; storage keys and schemas unchanged.
+
+## V13.8.0 — Live Battle Intelligence
+Optional live recording in Battle Timer. Start with live recording enabled; record fight rewards and evidence, tap win or defeat, and review the confirmed ladder total and optional completion bonus. Pauses are excluded; durations measure time between taps (including transitions). Completed rows persist in the dashboard timer draft. Saving writes one ladder and its annotations together, without changing calculator BR. The legacy timer and annotation editor remain. Use the original app storage key and export a backup before updating. V13.7.2 is the baseline; V13.7.3 was not applied.

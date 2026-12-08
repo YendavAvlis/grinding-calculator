@@ -849,3 +849,6 @@ html[data-ux-text="large"] #mobile-menu .mobile-menu-utilities {grid-template-co
   .ix-panel .actions .action { flex:1 1 100%; }
   .ix-panel .ix-scroll-hint { display:block; }
 }
+
+/* V13.8.0 live fight workflow */
+.live-panel{margin:1rem 0;padding:1rem;border:1px solid var(--border, #41444a);border-radius:14px;min-width:0}.live-panel[hidden],.live-panel [hidden]{display:none!important}.live-panel .entry-grid>*{min-width:0}.live-panel .timer-face output{font-size:clamp(1.8rem,8vw,3rem)}
